@@ -1,14 +1,18 @@
 **Targeted version:** -.-  
 **Core dev responsible:** ---
 
+### References
+
+* (external sources)
+
 ## Features agreed upon
 
-* one
+* (at least 3 core devs agree)
 
 ## Proposals
 
-* two
+* (undecided)
 
 ## Decided against
 
-* three
+* (at least 3 core devs against)
