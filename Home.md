@@ -1,2 +1,2 @@
-Documents for review:
-#1 [[QueryBuilder rewrite]]
+Documents under review:
+1. [[QueryBuilder rewrite]]
