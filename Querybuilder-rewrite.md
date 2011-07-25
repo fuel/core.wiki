@@ -1,6 +1,6 @@
 **Targeted version:** 1.1
 
-## Changes at least necessary
+## Changes agreed upon
 
 * The compilation should go into the sql engine driver instead of in the QB
 * PDO will be the "default" driver, with mysql & mysqli drivers included for legacy support
