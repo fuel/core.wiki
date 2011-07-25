@@ -2,4 +2,12 @@ Here the core devs will collaborate on writing documents that describe new featu
 
 ## Currently under review
 
-1. [[QueryBuilder rewrite]]
+* [[QueryBuilder rewrite]]
+
+## Fixed, waiting to be implemented
+
+(none yet)
+
+### Template
+
+* [[Feature proposal template]]
