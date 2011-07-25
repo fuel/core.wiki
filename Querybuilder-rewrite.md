@@ -1,4 +1,5 @@
-**Targeted version:** 1.1
+**Targeted version:** 1.1  
+**Core dev responsible:** (none yet)
 
 ## Changes agreed upon
 
@@ -11,3 +12,7 @@
 
 * Let's look into merging the DBUtil class into the drivers of the Query Builder (Jelmer)
 * Define generic syntax for DBUtil so it becomes more portable (Harro)
+
+## Decided against
+
+* (none yet)
