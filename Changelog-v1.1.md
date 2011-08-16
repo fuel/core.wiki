@@ -6,3 +6,4 @@ Important changes that need extra attention when releasing:
 * `Input::post(null)` doesn't work to get full post array anymore, just `Input::post()` without params - same for all other Input methods
 * `Validation::errors()` is depricated and replaced by singular form `Validation::error()` to be more in line with other class methods
 * `File::read_dir()` (and related methods on Area and Directory handler) now return dirnames with directory separator suffix
+* `Uri::detect()` moved to `Input::detect_uri()` as it is part of the input and thus should be part of the input class
