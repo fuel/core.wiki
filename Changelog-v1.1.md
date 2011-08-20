@@ -8,3 +8,4 @@ Important changes that need extra attention when releasing:
 * `File::read_dir()` (and related methods on Area and Directory handler) now return dirnames with directory separator suffix
 * `Uri::detect()` moved to `Input::detect_uri()` as it is part of the input and thus should be part of the input class
 * Moved the Environment setting from the `app/config/config.php` file to the `app/bootstrap.php` file.
+* Error reporting in `public/index.php` now defaults to `E_ALL|E_STRICT` instead of just `E_ALL`, this will make errors show that previously only appeared in logs
