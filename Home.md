@@ -10,6 +10,7 @@ Here the core devs will collaborate on writing documents that describe new featu
 
 ### Proposals currently under review
 
+* [[Syntax Changes]]
 * [[QueryBuilder rewrite]]
 
 ### Fixed proposals, waiting to be implemented
