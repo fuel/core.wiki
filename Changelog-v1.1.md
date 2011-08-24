@@ -8,6 +8,5 @@ Important changes that need extra attention when releasing:
 * `File::read_dir()` (and related methods on Area and Directory handler) now return dirnames with directory separator suffix
 * `Uri::detect()` moved to `Input::uri()` as it is part of the input and thus should be part of the input class
 * Moved the Environment setting from the `app/config/config.php` file to the `app/bootstrap.php` file.
-* Error reporting in `public/index.php` now defaults to `-1` instead of just `E_ALL`, this is more future proof to report all errors and will now make `E_STRICT` errors show that previously only appeared in logs
 * All `factory()` methods have been renamed to `forge()`.  This name better states the method's function.  The `factory()` methods are still there for backwards compatibility, but are deprecated and will log warning messages when used.
 * The `$this->response` Response object is now deprecated.  Your action methods should return either a string, View object, ViewModel object or a Response object.
