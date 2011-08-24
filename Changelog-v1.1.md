@@ -14,4 +14,4 @@ Important changes that need extra attention when releasing:
 * `Input::get_post()` has been deprecated and replaced by `Input::param()`.  It now also includes PUT and DELETE variables.
 * All `factory()` methods have been renamed to `forge()`.  This name better states the method's function.  The `factory()` methods are still there for backwards compatibility, but are deprecated and will log warning messages when used.
 * The `$this->response` Response object is now deprecated.  Your action methods should return either a string, View object, ViewModel object or a Response object.
-* __Security__: Added Fuel's own response object to default whitelist of objects that aren't encoded on output by the View when passed.
+* __Security__: Added Fuel's own response object class `Fuel\Core\Response` to default whitelist of objects that aren't encoded on output by the View when passed.
