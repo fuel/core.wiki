@@ -8,6 +8,7 @@ Important changes that need extra attention when releasing:
 * `File::read_dir()` (and related methods on Area and Directory handler) now return dirnames with directory separator suffix
 * `Uri::detect()` moved to `Input::uri()` as it is part of the input and thus should be part of the input class
 * Moved the Environment setting from the `app/config/config.php` file to the `app/bootstrap.php` file.
+* Added `Fuel::value()` which checks if the given value is a Closure, and returns the result of the Closure if it is, otherwise, simply the value.
 * Added methods `Arr::get()` and `Arr::set()`.
 * `Arr::element()` and `Arr::elements()` have been deprecated.  Use the new `Arr::get()` instead.
 * `Input::get_post()` has been deprecated and replaced by `Input::param()`.  It now also includes PUT and DELETE variables.
