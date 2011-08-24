@@ -10,15 +10,18 @@ Important changes that need extra attention when releasing v1.1.
 * Moved the Environment setting from the `app/config/config.php` file to the `app/bootstrap.php` file.
 * All `factory()` methods have been renamed to `forge()`.  This name better states the method's function.  The `factory()` methods are still there for backwards compatibility, but are deprecated and will log warning messages when used.
 * The `$this->response` Response object is now deprecated.  Your action methods should return either a string, View object, ViewModel object or a Response object.
-* __Security__: Added Fuel's own response object class `Fuel\Core\Response` to default whitelist in `app/config/config.php` of objects that aren't encoded on output by the View when passed.
+
+### Security related
+
+* Added Fuel's own response object class `Fuel\Core\Response` to default whitelist in `app/config/config.php` of objects that aren't encoded on output by the View when passed.
 
 ### Specific classes
 
-* `Input::post(null)` doesn't work to get full post array anymore, just `Input::post()` without params - same for all other Input methods
-* `Input::get_post()` has been deprecated and replaced by `Input::param()`.  It now also includes PUT and DELETE variables.
-* `Validation::errors()` is depricated and replaced by singular form `Validation::error()` to be more in line with other class methods
-* `File::read_dir()` (and related methods on Area and Directory handler) now return dirnames with directory separator suffix
-* `Uri::detect()` moved to `Input::uri()` as it is part of the input and thus should be part of the input class
-* Added `Fuel::value()` which checks if the given value is a Closure, and returns the result of the Closure if it is, otherwise, simply the value.
-* Added methods `Arr::get()` and `Arr::set()`.
-* `Arr::element()` and `Arr::elements()` have been deprecated.  Use the new `Arr::get()` instead.
+* __Arr__: Added methods `Arr::get()` and `Arr::set()`.
+* __Arr__: `Arr::element()` and `Arr::elements()` have been deprecated.  Use the new `Arr::get()` instead.
+* __File__: `File::read_dir()` (and related methods on Area and Directory handler) now return dirnames with directory separator suffix
+* __Fuel__: Added `Fuel::value()` which checks if the given value is a Closure, and returns the result of the Closure if it is, otherwise, simply the value.
+* __Input__: `Input::post(null)` doesn't work to get full post array anymore, just `Input::post()` without params - same for all other Input methods
+* __Input__: `Input::get_post()` has been deprecated and replaced by `Input::param()`.  It now also includes PUT and DELETE variables.
+* __Input / Uri__: `Uri::detect()` moved to `Input::uri()` as it is part of the input and thus should be part of the input class
+* __Validation__: `Validation::errors()` is depricated and replaced by singular form `Validation::error()` to be more in line with other class methods
