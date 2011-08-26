@@ -13,14 +13,9 @@ While going through the Lang class to see if I could add support for working wit
 * Support the `.` notation for deeper groups in `Lang::set()`
 * Allow loading of multiple languages by setting the language during loading
 
-## Features agreed upon
-
-* (at least 3 core devs agree)
-
-## Decided against
-
-* (at least 3 core devs against)
-
 ## References
 
 * This relates to issue #416
+* Commit: 348d6e76abaf39b1e50d (lang param for `Lang::load()` and init method for fallback)
+* Commit: 49d0bbbbb750e4f8431b (`Arr::get()` and `Arr::set()`)
+* Commit: e462e4f902e662d2b7f1 (depricated `Lang::line()` in favor of `Lang::get()`)
