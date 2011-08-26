@@ -11,12 +11,15 @@ Here the core devs will collaborate on writing documents that describe new featu
 ### Proposals currently under review
 
 * [[Syntax Changes]]
-* [[Lang class changes]]
 * [[QueryBuilder rewrite]]
 
-### Fixed proposals, waiting to be implemented
+### Waiting to be implemented
 
 (none yet)
+
+### Finished for 1.1
+
+* [[Lang class changes]]
 
 ### Template for a new proposal
 
