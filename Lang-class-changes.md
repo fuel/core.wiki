@@ -3,8 +3,8 @@
 
 While going through the Lang class to see if I could add support for working with multiple languages I discovered on a few problems/weird things:
 
-* [We allow multiple languages to be set](https://github.com/fuel/core/blob/1.1%2Fdevelop/classes/lang.php#L36), I understand a fallback language (maybe even multiple fallbacks) but this just seems very messy to have more than 1 as the default.
-* Language class supports groups and deep groups for getting, [but not for setting](https://github.com/fuel/core/blob/1.1%2Fdevelop/classes/lang.php#L96)
+* We allow multiple languages to be set, I understand a fallback language (maybe even multiple fallbacks) but this just seems very messy to have more than 1 as the default.
+* Language class supports groups and deep groups for getting, but not for setting
 
 ## Proposals
 
