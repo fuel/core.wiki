@@ -10,6 +10,7 @@ Important changes that need extra attention when releasing v1.1.
 * Moved the Environment setting from the `app/config/config.php` file to the `app/bootstrap.php` file.
 * All `factory()` methods have been renamed to `forge()`.  This name better states the method's function.  The `factory()` methods are still there for backwards compatibility, but are deprecated and will log warning messages when used.
 * The `$this->response` Response object is now deprecated.  Your action methods should return either a string, View object, ViewModel object or a Response object.
+* Added the `fuel/app/vendor` directory to the default install.
 
 ### Security related
 
@@ -28,4 +29,5 @@ Important changes that need extra attention when releasing v1.1.
 
 ### Packages
 
-* Added Parser package.
+* __Parser__: Added Parser package to the default install.
+* __Parser__: Mustache is now part of the Parser package by default.  Version 0.7.1. 
