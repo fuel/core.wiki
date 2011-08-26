@@ -25,3 +25,7 @@ Important changes that need extra attention when releasing v1.1.
 * __Input__: `Input::get_post()` has been deprecated and replaced by `Input::param()`.  It now also includes PUT and DELETE variables.
 * __Input / Uri__: `Uri::detect()` moved to `Input::uri()` as it is part of the input and thus should be part of the input class
 * __Validation__: `Validation::errors()` is depricated and replaced by singular form `Validation::error()` to be more in line with other class methods
+
+### Packages
+
+* Added Parser package.
