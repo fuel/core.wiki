@@ -15,6 +15,7 @@ Important changes that need extra attention when releasing v1.1.
 ### Security related
 
 * Added Fuel's own response object class `Fuel\Core\Response` to default whitelist in `app/config/config.php` of objects that aren't encoded on output by the View when passed.
+* The `security.auto_encode_view_data` config option in `app/config/config.php` has been renamed to `security.auto_filter_output`.
 
 ### Specific classes
 
@@ -32,7 +33,7 @@ Important changes that need extra attention when releasing v1.1.
 * __ViewModel__: Refactored the class internals to work more transparently with the `View`.
 * __ViewModel__: Deprecated `$this->_template` and renamed it to `$this->_view`.
 * __ViewModel__: Updated to work with the refactored `View` class.  Added `$this->bind()`.
-
+* __ViewModel__: Deprecated `$this->set_template()` and renamed it to `$this->set_view()`.
 ### Packages
 
 * __Parser__: Added Parser package to the default install.
