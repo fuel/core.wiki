@@ -29,6 +29,7 @@ Important changes that need extra attention when releasing v1.1.
 * __View__: The view class has been refactored and works much better now.  Output filtering is vastly improved.
 * __View__: `View::capture()` has been split into two protected instance methods: `process_file()` and `get_data()`.  You will need to update your View class extensions.
 * __View__: `View::$auto_encode` has been removed.  It has been replaced but auto_filter, which is per-view instance.
+* __ViewModel__: Refactored the class internals to work more transparently with the `View`.
 * __ViewModel__: Deprecated `$this->_template` and renamed it to `$this->_view`.
 * __ViewModel__: Updated to work with the refactored `View` class.  Added `$this->bind()`.
 
