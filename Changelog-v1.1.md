@@ -13,6 +13,7 @@ Important changes that need extra attention when releasing v1.1.
 * Added the `fuel/app/vendor` directory to the default install.
 * You can now have an unlimited number of sub-directories for your controllers. (e.g. `classes/controller/admin/users/groups.php` with a class name of `Controller_Admin_Users_Groups` would be at `site.com/admin/users/groups`)
 * There is no longer a default controller for directories.  It used to be that going to something like `site.com/admin` would bring up `Controller_Admin_Admin` in `classes/controller/admin/admin.php`.  Now you must place that controller at it's expected location `classes/controller/admin.php` with a name of `Controller_Admin`.
+* A `Controller::after()` method now gets passed the response of the controller, **it must return that response** (or modified) as well.
 
 ### Security related
 
