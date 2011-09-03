@@ -26,11 +26,13 @@ Important changes that need extra attention when releasing v1.1.
 * __Arr__: Added methods `Arr::get()` and `Arr::set()`.
 * __Arr__: `Arr::element()` and `Arr::elements()` have been deprecated.  Use the new `Arr::get()` instead.
 * __File__: `File::read_dir()` (and related methods on Area and Directory handler) now return dirnames with directory separator suffix
+* __Fieldset_Field__: Parsing of validation rules has been moved from `Fieldset_Field::add_rule()` to `Validaton::_find_fule()`, from the outside the method still works the same but notices for inactive rules are now only shown when running the validation.
 * __Fuel__: Added `Fuel::value()` which checks if the given value is a Closure, and returns the result of the Closure if it is, otherwise, simply the value.
 * __Input__: `Input::post(null)` doesn't work to get full post array anymore, just `Input::post()` without params - same for all other Input methods
 * __Input__: `Input::get_post()` has been deprecated and replaced by `Input::param()`.  It now also includes PUT and DELETE variables.
 * __Input / Uri__: `Uri::detect()` moved to `Input::uri()` as it is part of the input and thus should be part of the input class
 * __Validation__: `Validation::errors()` is depricated and replaced by singular form `Validation::error()` to be more in line with other class methods
+* __Validation__: New 3rd parameter added to `Validation::run()` that allows adding callables for the duration of the run.
 * __View__: The view class has been refactored and works much better now.  Output filtering is vastly improved.
 * __View__: `View::capture()` has been split into two protected instance methods: `process_file()` and `get_data()`.  You will need to update your View class extensions.
 * __View__: `View::$auto_encode` has been removed.  It has been replaced but auto_filter, which is per-view instance.
