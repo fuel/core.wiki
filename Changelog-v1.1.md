@@ -40,6 +40,7 @@ Important changes that need extra attention when releasing v1.1.
 * __ViewModel__: Deprecated `$this->_template` and renamed it to `$this->_view`.
 * __ViewModel__: Updated to work with the refactored `View` class.  Added `$this->bind()`.
 * __ViewModel__: Deprecated `$this->set_template()` and renamed it to `$this->set_view()`.
+* __Html__: Removed (not deprecated) the following methods: `Html::h()`, `Html::br()`, `Html::hr()`, `Html::nbs()`, `Html::title()`, `Html::header()`.  You should simply write the HTML yourself.
 
 ### Packages
 
