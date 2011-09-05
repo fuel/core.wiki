@@ -10,8 +10,7 @@ Here the core devs will collaborate on writing documents that describe new featu
 
 ### Proposals currently under review
 
-* [[Syntax Changes]]
-* [[QueryBuilder rewrite]]
+* [[QueryBuilder rewrite]] *postponed to 2.0*
 
 ### Waiting to be implemented
 
@@ -20,6 +19,7 @@ Here the core devs will collaborate on writing documents that describe new featu
 ### Finished for 1.1
 
 * [[Lang class changes]]
+* [[Syntax Changes]]
 
 ### Template for a new proposal
 
