@@ -20,7 +20,7 @@ Important changes that need extra attention when releasing v1.1.
 
 * Added Fuel's own response object class `Fuel\Core\Response` to default whitelist in `app/config/config.php` of objects that aren't encoded on output by the View when passed.
 * The `security.auto_encode_view_data` config option in `app/config/config.php` has been renamed to `security.auto_filter_output`.
-* `stdClass` was part of the default whitelisted classes, this was a bug and it has been removed.
+* `stdClass` was part of the default whitelisted classes from output encoding, this was a bug and it has been removed.
 
 ### Specific classes
 
