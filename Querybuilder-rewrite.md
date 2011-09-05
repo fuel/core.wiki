@@ -1,4 +1,4 @@
-**Targeted version:** 1.1  
+**Targeted version:** 2.0  
 **Core dev responsible:** (none yet)
 
 ## Changes agreed upon
