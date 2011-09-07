@@ -14,7 +14,7 @@
 * Define generic syntax for DBUtil so it becomes more portable (Harro)
 * Create a query builder that fully models a query, thus should be able to translate it to whatever dialect is used (Jelmer)
 * Base the connection part around PDO (Jelmer)
-* Base the query builder syntax around mySQL
+* Base the query builder syntax around mySQL (Jelmer)
 
 ## Decided against
 
