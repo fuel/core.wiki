@@ -28,6 +28,8 @@ Important changes that need extra attention when releasing v1.1.
 * __Arr__: `Arr::element()` and `Arr::elements()` have been deprecated.  Use the new `Arr::get()` instead.
 * __File__: `File::read_dir()` (and related methods on Area and Directory handler) now return dirnames with directory separator suffix
 * __Fieldset_Field__: Parsing of validation rules has been moved from `Fieldset_Field::add_rule()` to `Validaton::_find_fule()`, from the outside the method still works the same but notices for inactive rules are now only shown when running the validation.
+* __Form__: Added inline error reporting, which must first be switched on in config and will replace an `{error_msg}` tag
+* __Form__: New default form template which puts it inside a table.
 * __Fuel__: Added `Fuel::value()` which checks if the given value is a Closure, and returns the result of the Closure if it is, otherwise, simply the value.
 * __Input__: `Input::post(null)` doesn't work to get full post array anymore, just `Input::post()` without params - same for all other Input methods
 * __Input__: `Input::get_post()` has been deprecated and replaced by `Input::param()`.  It now also includes PUT and DELETE variables.
