@@ -6,7 +6,7 @@
 
 * The compilation should go into the sql engine driver instead of in the QB
 * PDO will be the "default" driver, with mysql & mysqli drivers included for legacy support
-* The base PDO driver will have specialized extensions for mySQL, SQLite and PostgreSQL (?)
+* The base PDO driver will have specialized extensions for mySQL, SQLite and PostgreSQL
 * Other extensions can be developed if there is enough support for it (both dev's and testers)
 
 ## Proposals
