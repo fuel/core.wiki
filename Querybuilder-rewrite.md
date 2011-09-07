@@ -1,5 +1,6 @@
 **Targeted version:** 2.0  
-**Core dev responsible:** (none yet)
+**Core dev responsible:** (none yet)  
+**Repo:** [fuel/query-builder](https://github.com/fuel/query-builder)
 
 ## Changes agreed upon
 
