@@ -51,5 +51,6 @@ Important changes that need extra attention when releasing v1.1.
 * __Auth__: Renamed default table name from `simpleusers` to `users`.
 * __Auth__: Added config options for DB connection and table columns used for fetching the user.
 * __Orm__: Lots of tweaks to `Observer_Validation` related to changes to `Validation` & `Fieldset_Field` classes. Also changed it to only save properties that are actually changed.
+* __Orm__: Added support for changing the type of join used when fetching relations, example: `Model_Example::query()->related('something', array('join_type' => 'inner'))->get();`
 * __Parser__: Added Parser package to the default install.
 * __Parser__: Mustache is now part of the Parser package by default.  Version 0.7.1.
