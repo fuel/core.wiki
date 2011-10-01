@@ -50,6 +50,7 @@ Important changes that need extra attention when releasing v1.1.
 
 * __Auth__: Renamed default table name from `simpleusers` to `users`.
 * __Auth__: Added config options for DB connection and table columns used for fetching the user.
+* __Auth__: Removed default config for groups & roles in `simpleauth.php` config file, only commented out examples left.
 * __Orm__: Lots of tweaks to `Observer_Validation` related to changes to `Validation` & `Fieldset_Field` classes. Also changed it to only save properties that are actually changed.
 * __Orm__: Added support for changing the type of join used when fetching relations, example: `Model_Example::query()->related('something', array('join_type' => 'inner'))->get();`
 * __Parser__: Added Parser package to the default install.
