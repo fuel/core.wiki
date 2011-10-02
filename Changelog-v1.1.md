@@ -56,3 +56,4 @@ Important changes that need extra attention when releasing v1.1.
 * __Orm__: Added support for changing the type of join used when fetching relations, example: `Model_Example::query()->related('something', array('join_type' => 'inner'))->get();`
 * __Parser__: Added Parser package to the default install.
 * __Parser__: Mustache is now part of the Parser package by default.  Version 0.7.1.
+* __Email__: The Email package is added.
