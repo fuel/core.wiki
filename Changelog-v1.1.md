@@ -25,7 +25,7 @@ Important changes that need extra attention when releasing v1.1.
 
 ### Specific classes
 
-* __Arr__: Added methods `Arr::get()` and `Arr::set()`.
+* __Arr__: Added methods `Arr::get()`, `Arr::set()` and `Arr::prepend()`.
 * __Arr__: `Arr::element()` and `Arr::elements()` have been deprecated.  Use the new `Arr::get()` instead.
 * __File__: `File::read_dir()` (and related methods on Area and Directory handler) now return dirnames with directory separator suffix
 * __Fieldset_Field__: Parsing of validation rules has been moved from `Fieldset_Field::add_rule()` to `Validaton::_find_fule()`, from the outside the method still works the same but notices for inactive rules are now only shown when running the validation.
