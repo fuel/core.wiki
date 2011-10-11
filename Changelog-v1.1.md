@@ -18,6 +18,7 @@ Important changes that need extra attention when releasing v1.1.
 * Module routes are prepended to the routes array when Fuel detects the fist URI segment as a module, therefor parsing them before an `(:any)` route in the app config.
 * Config is now environment aware and allows partial/full overwriting of the base config from subdirectories in the config dir named after the environment.
 * Added a new `Theme` class.  It allows you to easily add Theme support to your applications.
+* `Fuel_Exception` has been renamed to `FuelException`
 
 ### Security related
 
