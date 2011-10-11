@@ -19,6 +19,7 @@ Important changes that need extra attention when releasing v1.1.
 * Config is now environment aware and allows partial/full overwriting of the base config from subdirectories in the config dir named after the environment.
 * Added a new `Theme` class.  It allows you to easily add Theme support to your applications.
 * `Fuel_Exception` has been renamed to `FuelException`
+* `Fuel::find_file()` and related methods are now deprecated.  Use the `Finder` class instead (e.g. `Finder::search()`).
 
 ### Security related
 
