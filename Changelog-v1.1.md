@@ -20,6 +20,7 @@ Important changes that need extra attention when releasing v1.1.
 * Added a new `Theme` class.  It allows you to easily add Theme support to your applications.
 * `Fuel_Exception` has been renamed to `FuelException`
 * `Fuel::find_file()` and related methods are now deprecated.  Use the `Finder` class instead (e.g. `Finder::search()`).
+* Migrations are now supported in Modules and Packages
 
 ### Security related
 
