@@ -2,7 +2,7 @@ Important changes that need extra attention when releasing v1.1.
 
 ### System changes
 
-* Deprication of `Request::show_404()`, replaced with `throw new Request404Exception` that has a handle method to show the 404
+* Deprication of `Request::show_404()`, replaced with `throw new HttpNotFoundException` that has a handle method to show the 404
 * Support for `handle()` method that is run when an exception isn't caught before `Error::exception_handler()` catches it.
 * Support for special `_404_` route now in `public/index.php` thus no longer part of the core but still supported as a 'official default'
 * Closures are now also supported in routes, thus routing to a Closure instead of a controler/method uri. Also added support for any type of callable in Route extensions you write yourself.
