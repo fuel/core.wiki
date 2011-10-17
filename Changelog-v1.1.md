@@ -21,6 +21,10 @@ Important changes that need extra attention when releasing v1.1.
 * `Fuel_Exception` has been renamed to `FuelException`
 * `Fuel::find_file()` and related methods are now deprecated.  Use the `Finder` class instead (e.g. `Finder::search()`).
 * Migrations are now supported in Modules and Packages
+* Routing has 3 new shortcuts:
+	* `:almun` matches all utf-8 alphabetical and numeric characters
+	* `:num` matches all numeric characters.
+	* `:alpha` matches all utf-8 alphabetical characters
 
 ### Security related
 
