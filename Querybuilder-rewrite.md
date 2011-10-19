@@ -13,12 +13,11 @@
 
 * Let's look into merging the DBUtil class into the drivers of the Query Builder (Jelmer)
 * Define generic syntax for DBUtil so it becomes more portable (Harro)
-* Create a query builder that fully models a query, thus should be able to translate it to whatever dialect is used (Jelmer)
 * Solve the issue of passing DB objects to View when encoding is enabled (Harro)
 * Base the connection part around PDO (Jelmer)
 * Base the query builder syntax around mySQL (Jelmer)
 * Support no-sql databases MongoDB and CouchDB (Frank)
-* Separate the query builder into a Query Collector and Query Compiler to support no-sql databases. (Frank)
+* Separate the query builder into a Query Collector and Query Compiler to support no-sql databases and dialect specific sql. (Frank)
 
 ## Decided against
 
