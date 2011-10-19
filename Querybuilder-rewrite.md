@@ -17,6 +17,8 @@
 * Solve the issue of passing DB objects to View when encoding is enabled (Harro)
 * Base the connection part around PDO (Jelmer)
 * Base the query builder syntax around mySQL (Jelmer)
+* Support no-sql databases MongoDB and CouchDB (Frank)
+* Separate the query builder into a Query Collector and Query Compiler to support no-sql databases. (Frank)
 
 ## Decided against
 
