@@ -25,6 +25,7 @@ Important changes that need extra attention when releasing v1.1.
 	* `:almun` matches all utf-8 alphabetical and numeric characters
 	* `:num` matches all numeric characters.
 	* `:alpha` matches all utf-8 alphabetical characters
+* Put the `Autoloader` class into `Fuel\Core` to allow extending it, it must now be required in the app bootstrap file which is also the location where you must require your own extension.
 
 ### Security related
 
