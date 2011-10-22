@@ -37,6 +37,7 @@ Important changes that need extra attention when releasing v1.1.
 
 * __Arr__: Added methods `Arr::get()`, `Arr::set()` and `Arr::prepend()`.
 * __Arr__: `Arr::element()` and `Arr::elements()` have been deprecated.  Use the new `Arr::get()` instead.
+* __Database__: Using transactions will no longer prevent exceptions, exceptions are thrown and should be handled by the dev. The `Database_Transaction` class has been deprecated as it has little use because of this change.
 * __File__: `File::read_dir()` (and related methods on Area and Directory handler) now return dirnames with directory separator suffix
 * __Fieldset_Field__: Parsing of validation rules has been moved from `Fieldset_Field::add_rule()` to `Validaton::_find_fule()`, from the outside the method still works the same but notices for inactive rules are now only shown when running the validation.
 * __Form__: Added inline error reporting, which must first be switched on in config and will replace an `{error_msg}` tag
