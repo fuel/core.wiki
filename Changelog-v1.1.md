@@ -47,6 +47,7 @@ Important changes that need extra attention when releasing v1.1.
 * __Input__: `Input::post(null)` doesn't work to get full post array anymore, just `Input::post()` without params - same for all other Input methods
 * __Input__: `Input::get_post()` has been deprecated and replaced by `Input::param()`.  It now also includes PUT and DELETE variables.
 * __Input / Uri__: `Uri::detect()` moved to `Input::uri()` as it is part of the input and thus should be part of the input class
+* __Request__: You can now also do external requests through the Request class, for now only a curl driver: `Request::forge('http//url', 'curl')` or `Request::forge('http//url', array('driver' => 'curl', 'method' => 'post', 'params' => array())`.
 * __Validation__: `Validation::errors()` is depricated and replaced by singular form `Validation::error()` to be more in line with other class methods
 * __Validation__: New 3rd parameter added to `Validation::run()` that allows adding callables for the duration of the run.
 * __View__: The view class has been refactored and works much better now.  Output filtering is vastly improved.
