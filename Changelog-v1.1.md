@@ -2,6 +2,7 @@ Important changes that need extra attention when releasing v1.1.
 
 ### System changes
 
+* The `$request->controller` property no longer holds just the lowercase controller segment(s) but the full classname of the Controller.
 * Deprication of `Request::show_404()`, replaced with `throw new HttpNotFoundException` that has a handle method to show the 404
 * Support for `handle()` method that is run when an exception isn't caught before `Error::exception_handler()` catches it.
 * Support for special `_404_` route now in `public/index.php` thus no longer part of the core but still supported as a 'official default'
