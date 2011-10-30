@@ -66,6 +66,7 @@ Important changes that need extra attention when releasing v1.1.
 * __Auth__: Renamed default table name from `simpleusers` to `users`.
 * __Auth__: Added config options for DB connection and table columns used for fetching the user.
 * __Auth__: Removed default config for groups & roles in `simpleauth.php` config file, only commented out examples left.
+* __Auth__: Added new `created_at` column to SimpleAuth users table which will keep the UNIX timestamp for when the user was created, suggested SQL to update: ```ALTER TABLE `users` ADD `created_at` INT( 11 ) UNSIGNED NOT NULL```
 * __Orm__: Lots of tweaks to `Observer_Validation` related to changes to `Validation` & `Fieldset_Field` classes. Also changed it to only save properties that are actually changed.
 * __Orm__: The `ValidationFailed` thrown when the `Observer_Validation` fails now includes a reference to the Fieldset instance that failed: `$valfailed->get_fieldset();`
 * __Orm__: Added support for changing the type of join used when fetching relations, example: `Model_Example::query()->related('something', array('join_type' => 'inner'))->get();`
