@@ -73,6 +73,7 @@ Important changes that need extra attention when releasing v1.1.
 * __Orm__: Added support for changing the type of join used when fetching relations, example: `Model_Example::query()->related('something', array('join_type' => 'inner'))->get();`
 * __Orm__: Observers are no longer singleton but one instance per model with per model settings, check docs for more info.
 * __Orm__: Added support for using a database view instead of the normal table for fetching objects, this allows you to define a view with additional fields which can be fetched by the ORM.
+* __Orm__: Default where conditions for a relation are now put in the ON() part of a join.
 * __Parser__: Added Parser package to the default install.
 * __Parser__: Mustache is now part of the Parser package by default.  Version 0.7.1.
 * __Email__: The Email package is added.
