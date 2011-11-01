@@ -41,6 +41,7 @@ Important changes that need extra attention when releasing v1.1.
 * __Database__: Using transactions will no longer prevent exceptions, exceptions are thrown and should be handled by the dev. The `Database_Transaction` class has been deprecated as it has little use because of this change.
 * __File__: `File::read_dir()` (and related methods on Area and Directory handler) now return dirnames with directory separator suffix
 * __Fieldset_Field__: Parsing of validation rules has been moved from `Fieldset_Field::add_rule()` to `Validaton::_find_fule()`, from the outside the method still works the same but notices for inactive rules are now only shown when running the validation.
+* __Fieldset_Field__: You can now set the type to `false` to prevent a field from being rendered.
 * __Form__: Added inline error reporting, which must first be switched on in config and will replace an `{error_msg}` tag
 * __Form__: New default form template which puts it inside a table.
 * __Fuel__: Added `Fuel::value()` which checks if the given value is a Closure, and returns the result of the Closure if it is, otherwise, simply the value.
@@ -74,6 +75,7 @@ Important changes that need extra attention when releasing v1.1.
 * __Orm__: Observers are no longer singleton but one instance per model with per model settings, check docs for more info.
 * __Orm__: Added support for using a database view instead of the normal table for fetching objects, this allows you to define a view with additional fields which can be fetched by the ORM.
 * __Orm__: Default where conditions for a relation are now put in the ON() part of a join.
+* __Orm__: The Observer_Validation and form generation with the Fieldset class will ignore the primary key(s).
 * __Parser__: Added Parser package to the default install.
 * __Parser__: Mustache is now part of the Parser package by default.  Version 0.7.1.
 * __Email__: The Email package is added.
