@@ -18,6 +18,7 @@
 * Base the query builder syntax around mySQL (Jelmer)
 * Support no-sql databases MongoDB and CouchDB (Frank)
 * Separate the query builder into a Query Collector and Query Compiler to support no-sql databases and dialect specific sql. (Frank)
+* Replace current query return value (insert id, affected rows) by a method on the result object, requiring the tables primary keys as parameter. That would provide all drivers to possibility to return the correct values.
 
 ## Decided against
 
