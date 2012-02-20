@@ -9,6 +9,7 @@ This is not to say there'll necessarily be a 1.2 but this keeps track of importa
 * Security::htmlentities() now defaults to use ENT_QUOTES instead of ENT_COMPAT as flag. This is configurable in the second argument for the method and the default can be overwritten in config as `security.htmlentities_flags`.
 
 ### Specific classes
+
 * __Asset__: Separated into the static front (`Asset`) and dynamic instance (`Asset_Instance`).
 * __Database__: The PDO driver now supports list_columns().
 * __Date__: All fuel notices have been replaced by `UnexpectedValueException`s.
