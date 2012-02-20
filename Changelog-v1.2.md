@@ -10,7 +10,9 @@ This is not to say there'll necessarily be a 1.2 but this keeps track of importa
 
 ### Specific classes
 
-(empty)
+* __Controller_Template__: the $auto_render setting has been removed, to prevent rendering return whatever you want to use instead.
+* __Asset__: Separated into the static front (`Asset`) and dynamic instance (`Asset_Instance`).
+* __Form__: Separated into the static front (`Form`) and dynamic instance (`Form_Instance`).
 
 ### Packages
 
