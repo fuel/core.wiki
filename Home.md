@@ -17,10 +17,10 @@ Here the core devs will collaborate on writing documents that describe new featu
 
 (none yet)
 
-### Finished for 1.1
+### Finished
 
-* [[Lang class changes]]
-* [[Syntax Changes]]
+* [[Lang class changes]] (1.1)
+* [[Syntax Changes]] (1.1)
 
 ### Template for a new proposal
 
