@@ -2,6 +2,7 @@
 
 Pages to keep track of big changes for next release that need extra attention in release blog.
 
+* [[Changelog v1.2]]
 * [[Changelog v1.1]]
 
 ## RFCs for new features / big changes
