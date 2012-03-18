@@ -16,6 +16,8 @@ This is not to say there'll necessarily be a 1.2 but this keeps track of importa
 * __Date__: All fuel notices have been replaced by `UnexpectedValueException`s.
 * __Date__: On windows an extra fallback has been added for the `create_from_string()` method.
 * __Fieldset__: added `add_before()` and `add_after()` methods to insert a new field before/after a specific field.
+* __Fieldset_Field__: added `add_description()` method and `{description}` tag to templates.
+* __Fieldset_Field__: added `add_error_message()` method to create error message overwrites per field.
 * __Form__: Separated into the static front (`Form`) and dynamic instance (`Form_Instance`).
 * __Session__: Added session task to create and remove sessions table.
 
