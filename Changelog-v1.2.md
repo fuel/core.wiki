@@ -20,6 +20,7 @@ This is not to say there'll necessarily be a 1.2 but this keeps track of importa
 * __Fieldset_Field__: added `add_error_message()` method to create error message overwrites per field.
 * __Form__: Separated into the static front (`Form`) and dynamic instance (`Form_Instance`).
 * __Session__: Added session task to create and remove sessions table.
+* __Controller_Rest__: added a fallback to `"action_"` when no HTTP method action is found.
 
 ### Packages
 
