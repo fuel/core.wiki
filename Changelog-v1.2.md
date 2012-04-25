@@ -10,7 +10,7 @@ This is not to say there'll necessarily be a 1.2 but this keeps track of importa
 
 ### Specific classes
 
-* __Arr__: `Arr::to_assoc()` now throws a BadMethodCallException on bad input, `Arr::assoc_to_keyval()` now requires all parameters and first parameter must be an array or implement `Iterator`.
+* __Arr__: `Arr::to_assoc()` now throws a BadMethodCallException on bad input, `Arr::assoc_to_keyval()` now requires all parameters and first parameter must be an array or implement `Iterator`, Added `reverse_flatten` method.
 * __Asset__: Separated into the static front (`Asset`) and dynamic instance (`Asset_Instance`).
 * __Database__: The PDO driver now supports list_columns().
 * __Date__: All fuel notices have been replaced by `UnexpectedValueException`s.
