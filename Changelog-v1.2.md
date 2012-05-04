@@ -31,10 +31,15 @@ This is not to say there'll necessarily be a 1.2 but this keeps track of importa
 
 * Fuel::add_module(). Is replaced by Module::load().
 * Fuel::module_exists(). Is replaced by Module::exists().
+* Theme::asset(). Replaced by Theme::asset_path().
+* Theme::info(). Replaced by Theme::get_info().
+* Theme::all_info(). Replaced by Theme::load_info().
 
 ### System changes
 
 * __Controller_Template__: the $auto_render setting has been removed, to prevent rendering return whatever you want to use instead.
+* __Controller__: action methods, or the controllers after() method if present, now must return a Response object.
+* __Controller__: before() and after() methods are now optional, as documented.
 
 ### Security related
 
