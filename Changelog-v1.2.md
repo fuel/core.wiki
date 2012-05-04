@@ -1,11 +1,44 @@
 This is not to say there'll necessarily be a 1.2 but this keeps track of important changes to the 1.x branch. Important changes that need extra attention when releasing v1.2.
 
+### Removed code deprecated in 1.1
+
+* All factory() methods. Are replaced by forge().
+* Controller::render(). Is no longer used as actions need to return a Response object now.
+* Database_Connection::transactional(). Was already a NOOP.
+* DB::transactional(). Called Database_Connection::transactional().
+* Fuel_Exception class. Replaced by FuelException.
+* Input:get_post(). Replaced by Input::param().
+* Lang::line(). Replaced by Lang::get().
+* URI properties $uri and $segments are now protected. Use Uri::get() and Uri::get_segment() / Uri::get_segments().
+* Viewmodel property $_template. Is replaced by $_view.
+* Viewmodel::set_template(). Replaced by Viewmodel::set_view().
+* Request404Exception class. Is replaced by HttpNotFoundException.
+* Agent::is_mobile(). Replaced by Agent::is_mobiledevice().
+* Arr::element(). Replaced by Arr::get().
+* Arr::elements(). Replaced by Arr::get().
+* Arr::replace_keys(). Replaced by Arr::replace_key().
+* Fieldset::repopulate(). Undocumented parameter was removed, functionality is offered by Fieldset::populate().
+* Fieldset::errors(). Replaced by Fieldset::error().
+* Validation::errors(). Replaced by Validation::error().
+* Fuel::find_file(). Replaced by Finder::search().
+* Fuel::list_files(). Replaced by Finder::instance()->list_files().
+* Fuel::add_path(). Was used by find_file(), no longer needed.
+* Fuel::get_paths(). Was used by find_file(), no longer needed.
+* Fuel::add_package(). Replaced by Package::load().
+* Fuel::remove_package(). Replaced by Package::unload().
+
+### Code deprecated, to be removed in 1.3
+
+* Fuel::add_module(). Is replaced by Module::load().
+* Fuel::module_exists(). Is replaced by Module::exists().
+
 ### System changes
 
 * __Controller_Template__: the $auto_render setting has been removed, to prevent rendering return whatever you want to use instead.
 
 ### Security related
 
+* Security class now requires you to define the `security.output_filter` application config setting. An exception is thrown if it isn't present.
 * Security::htmlentities() now defaults to use ENT_QUOTES instead of ENT_COMPAT as flag. This is configurable in the second argument for the method and the default can be overwritten in config as `security.htmlentities_flags`.
 
 ### Specific classes
