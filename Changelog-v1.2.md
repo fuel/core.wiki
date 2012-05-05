@@ -29,11 +29,11 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 
 ### Code deprecated, to be removed in 1.3
 
-* Fuel::add_module(). Is replaced by Module::load().
-* Fuel::module_exists(). Is replaced by Module::exists().
-* Theme::asset(). Replaced by Theme::asset_path().
-* Theme::info(). Replaced by Theme::get_info().
-* Theme::all_info(). Replaced by Theme::load_info().
+* __Fuel__::add_module(). Is replaced by Module::load().
+* __Fuel__::module_exists(). Is replaced by Module::exists().
+* __Theme__::asset(). Replaced by Theme::asset_path().
+* __Theme__::info(). Replaced by Theme::get_info().
+* __Theme__::all_info(). Replaced by Theme::load_info().
 * __Pagination__: Class will be rewritten for the next version.
 
 ### System changes
