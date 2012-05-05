@@ -1,4 +1,4 @@
-This is not to say there'll necessarily be a 1.2 but this keeps track of important changes to the 1.x branch. Important changes that need extra attention when releasing v1.2.
+This keeps track of important changes to the 1.x branch. Important changes that need extra attention when releasing v1.2.
 
 ### Removed code deprecated in 1.1
 
@@ -34,6 +34,7 @@ This is not to say there'll necessarily be a 1.2 but this keeps track of importa
 * Theme::asset(). Replaced by Theme::asset_path().
 * Theme::info(). Replaced by Theme::get_info().
 * Theme::all_info(). Replaced by Theme::load_info().
+* __Pagination__: Class will be rewritten for the next version.
 
 ### System changes
 
