@@ -3,29 +3,29 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 ### Removed code deprecated in 1.1
 
 * All factory() methods. Are replaced by forge().
-* Controller::render(). Is no longer used as actions need to return a Response object now.
-* Database_Connection::transactional(). Was already a NOOP.
-* DB::transactional(). Called Database_Connection::transactional().
+* __Controller__::render(). Is no longer used as actions need to return a Response object now.
+* __Database_Connection__::transactional(). Was already a NOOP.
+* __DB__::transactional(). Called Database_Connection::transactional().
 * Fuel_Exception class. Replaced by FuelException.
-* Input:get_post(). Replaced by Input::param().
-* Lang::line(). Replaced by Lang::get().
+* __Input__::get_post(). Replaced by Input::param().
+* __Lang__::line(). Replaced by Lang::get().
 * URI properties $uri and $segments are now protected. Use Uri::get() and Uri::get_segment() / Uri::get_segments().
 * Viewmodel property $_template. Is replaced by $_view.
-* Viewmodel::set_template(). Replaced by Viewmodel::set_view().
+* __Viewmodel__::set_template(). Replaced by Viewmodel::set_view().
 * Request404Exception class. Is replaced by HttpNotFoundException.
-* Agent::is_mobile(). Replaced by Agent::is_mobiledevice().
-* Arr::element(). Replaced by Arr::get().
-* Arr::elements(). Replaced by Arr::get().
-* Arr::replace_keys(). Replaced by Arr::replace_key().
-* Fieldset::repopulate(). Undocumented parameter was removed, functionality is offered by Fieldset::populate().
-* Fieldset::errors(). Replaced by Fieldset::error().
-* Validation::errors(). Replaced by Validation::error().
-* Fuel::find_file(). Replaced by Finder::search().
-* Fuel::list_files(). Replaced by Finder::instance()->list_files().
-* Fuel::add_path(). Was used by find_file(), no longer needed.
-* Fuel::get_paths(). Was used by find_file(), no longer needed.
-* Fuel::add_package(). Replaced by Package::load().
-* Fuel::remove_package(). Replaced by Package::unload().
+* __Agent__::is_mobile(). Replaced by Agent::is_mobiledevice().
+* __Arr__::element(). Replaced by Arr::get().
+* __Arr__::elements(). Replaced by Arr::get().
+* __Arr__::replace_keys(). Replaced by Arr::replace_key().
+* __Fieldset__::repopulate(). Undocumented parameter was removed, functionality is offered by Fieldset::populate().
+* __Fieldset__::errors(). Replaced by Fieldset::error().
+* __Validation__::errors(). Replaced by Validation::error().
+* __Fuel__::find_file(). Replaced by Finder::search().
+* __Fuel__::list_files(). Replaced by Finder::instance()->list_files().
+* __Fuel__::add_path(). Was used by find_file(), no longer needed.
+* __Fuel__::get_paths(). Was used by find_file(), no longer needed.
+* __Fuel__::add_package(). Replaced by Package::load().
+* __Fuel__::remove_package(). Replaced by Package::unload().
 
 ### Code deprecated, to be removed in 1.3
 
