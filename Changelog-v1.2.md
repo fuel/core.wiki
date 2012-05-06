@@ -38,9 +38,16 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 
 ### System changes
 
-* __Controller_Template__: the $auto_render setting has been removed, to prevent rendering return whatever you want to use instead.
 * __Controller__: action methods, or the controllers after() method if present, now must return a Response object.
 * __Controller__: before() and after() methods are now optional, as documented.
+* __Controller_Template__: the $auto_render setting has been removed, to prevent rendering return whatever you want to use instead.
+* __Controller_Hybrid__: combine`Controller_Template` and `Controller_Rest` in a single base controller.
+* __Controller_Rest__: added a fallback to `"action_"` when no HTTP method action is found.
+* __Controller_Rest__: you can now define custom HTTP status codes
+* __Database__: The PDO driver now supports list_columns().
+* __Uri__: the URL extension is no longer part of the URI. A new `extension()` method allows you to fetch it.
+* __Request__: `Request_Curl` now properly deals with succesful requests that return a 4xx or 5xx HTTP status.
+* __Request__: `Request_Curl` and `Request_Soap` now supports returning header information. A `get_headers()` has been added to fetch them manually.
 
 ### Security related
 
@@ -53,7 +60,6 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 * __Arr__: `Arr::assoc_to_keyval()` now requires all parameters and first parameter must be an array or implement `Iterator`
 * __Arr__: Added `reverse_flatten()`, `is_assoc()` and `insert_before_key()` methods.
 * __Asset__: Separated into the static front (`Asset`) and dynamic instance (`Asset_Instance`).
-* __Database__: The PDO driver now supports list_columns().
 * __Date__: All fuel notices have been replaced by `UnexpectedValueException`s.
 * __Date__: On windows an extra fallback has been added for the `create_from_string()` method.
 * __Fieldset__: added `add_before()` and `add_after()` methods to insert a new field before/after a specific field.
@@ -61,15 +67,13 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 * __Fieldset_Field__: added `add_error_message()` method to create error message overwrites per field.
 * __Form__: Separated into the static front (`Form`) and dynamic instance (`Form_Instance`).
 * __Session__: Added session task to create and remove sessions table.
-* __Controller_Hybrid__: combine`Controller_Template` and `Controller_Rest` in a single base controller.
-* __Controller_Rest__: added a fallback to `"action_"` when no HTTP method action is found.
-* __Controller_Rest__: you can now define custom HTTP status codes
 * __Inflector__: now supports Hungarian accepted characters when converting to ascii.
 * __Cli__: now supports ANSICON on Windows for colored commandline output.
 * __Profiler__: profiler logging methods are now NO-OP's when the profiler is not loaded.
 * __Asset__: Separated into the static front (`Asset`) and dynamic instance (`Asset_Instance`).
 * __Asset__: `css()`, `js()` and `img()` methods are now chainable.
 * __Asset__: you can now specify a URL as location, for CDN support.
+* __Asset__: new `fail_silently` config value allows you to skip missing assets.
 * __Theme__: Separated into the static front (`Theme`) and dynamic instance (`Theme_Instance`).
 * __Theme__: now supports installation outside the docroot (for views)
 * __Theme__: now uses the `Asset` class to load theme assets
@@ -80,9 +84,7 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 * __Config__: now allow you to load a file by FQFN.
 * __Lang__: now allow you to load a file by FQFN.
 * __DB__: `cache()` now has the option not to cache empty resultsets.
-* __Uri__: the URL extension is no longer part of the URI. A new `extension()` method allows you to fetch it.
-* __Request__: `Request_Curl` now properly deals with succesful requests that return a 4xx or 5xx HTTP status.
-* __Request__: `Request_Curl` and `Request_Soap` now supports returning header information. A `get_headers()` has been added to fetch them manually.
+* __DB__: `where()` do now support closures to specify the where clause.
 * __DButil__: `create_database()` now supports 'IF NOT EXIST'.
 
 ### Packages
