@@ -110,6 +110,9 @@ __Fieldset__: added `add_before()` and `add_after()` methods to insert a new fie
 * __Auth__: SimpleAuth `SimpleUserUpdateException`s are now numbered to be able to identify the exact error after catching the exception.
 * __Email__: Now handles SMTP timeouts properly.
 * __Email__: You can now specify the return address.
+* __Email__: Now handles BCC lists correctly when using SMTP.
+* __Email__: Respects new lines in alt body better.
+* __Email__: You can now specify the return address.
 * __Oil__: Use `phpunit.xml` from `APPPATH` if present when running unit tests.
 * __Oil__: Reinstated `oil package` command to install packages from git repositories.
 * __Oil__: You can define the environment the command has to run in using the `-env` commandline switch.
