@@ -61,6 +61,16 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 * __Session__: Added session task to create and remove sessions table.
 * __Controller_Hybrid__: combine`Controller_Template` and `Controller_Rest` in a single base controller.
 * __Controller_Rest__: added a fallback to `"action_"` when no HTTP method action is found.
+* __Inflector__: now supports Hungarian accepted characters when converting to ascii.
+* __Cli__: now supports ANSICON on Windows for colored commandline output.
+* __Profiler__: profiler logging methods are now NO-OP's when the profiler is not loaded.
+* __Asset__: now supports multiple instances so you can load assets from different locations.
+* __Theme__: now supports multiple instances.
+* __Theme__: now supports installation outside the docroot (for views)
+* __Theme__: now uses the `Asset` class to load theme assets
+* __Input__: `method()` now supports the `X-HTTP-Method-Override` header.
+* __Model_Crud__: now supports `created_at` and `updated_at` fields, like `ORM\Model` does.
+* __Profiler__: now writes it's output under the page content, instead of using an overlay.
 
 ### Packages
 
