@@ -48,6 +48,8 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 * __Uri__: the URL extension is no longer part of the URI. A new `extension()` method allows you to fetch it.
 * __Request__: `Request_Curl` now properly deals with succesful requests that return a 4xx or 5xx HTTP status.
 * __Request__: `Request_Curl` and `Request_Soap` now supports returning header information. A `get_headers()` has been added to fetch them manually.
+* __Router__: can now be configured to treat URI's without regards to case.
+* __Module__: new `Module` class to load or unload modules.
 
 ### Security related
 
@@ -59,14 +61,18 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 * __Arr__: `Arr::to_assoc()` now throws a BadMethodCallException on bad input
 * __Arr__: `Arr::assoc_to_keyval()` now requires all parameters and first parameter must be an array or implement `Iterator`
 * __Arr__: Added `reverse_flatten()`, `is_assoc()` and `insert_before_key()` methods.
+* __Arr__: Added `in_array_recursive()` to do a recursive `in_array()` lookup.
 * __Asset__: Separated into the static front (`Asset`) and dynamic instance (`Asset_Instance`).
 * __Date__: All fuel notices have been replaced by `UnexpectedValueException`s.
 * __Date__: On windows an extra fallback has been added for the `create_from_string()` method.
-* __Fieldset__: added `add_before()` and `add_after()` methods to insert a new field before/after a specific field.
+* __Date__: new `display_timezone()' and `get_timezone_abbr()`, and changes to support working with multiple timezones.
+* __Fieldset__: added `set_fieldset_tag()` to define the fieldset tag.
+__Fieldset__: added `add_before()` and `add_after()` methods to insert a new field before/after a specific field.
 * __Fieldset_Field__: added `add_description()` method and `{description}` tag to templates.
 * __Fieldset_Field__: added `add_error_message()` method to create error message overwrites per field.
 * __Form__: Separated into the static front (`Form`) and dynamic instance (`Form_Instance`).
 * __Session__: Added session task to create and remove sessions table.
+* __Session__: New sessions are not saved until there is data present in the session.
 * __Inflector__: now supports Hungarian accepted characters when converting to ascii.
 * __Cli__: now supports ANSICON on Windows for colored commandline output.
 * __Profiler__: profiler logging methods are now NO-OP's when the profiler is not loaded.
@@ -75,17 +81,28 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 * __Asset__: you can now specify a URL as location, for CDN support.
 * __Asset__: new `fail_silently` config value allows you to skip missing assets.
 * __Theme__: Separated into the static front (`Theme`) and dynamic instance (`Theme_Instance`).
-* __Theme__: now supports installation outside the docroot (for views)
-* __Theme__: now uses the `Asset` class to load theme assets
+* __Theme__: now supports installation outside the docroot (for views).
+* __Theme__: now uses the `Asset` class to load theme assets.
+* __Theme__: instances now support templates, template partials and partial chrome templates.
 * __Input__: `method()` now supports the `X-HTTP-Method-Override` header.
+* __Input__: new `json()` and `xml()` methods to fetch json or xml from the HTTP request body.
 * __Model_Crud__: now supports `created_at` and `updated_at` fields, like `ORM\Model` does.
 * __Profiler__: now writes it's output under the page content, instead of using an overlay.
 * __Lang__: `load()` method now supports overwriting when merging language files.
+* __Config__: is now driver based to support `php`, `ini`, `yaml` and `json` type configs.
 * __Config__: now allow you to load a file by FQFN.
 * __Lang__: now allow you to load a file by FQFN.
+* __Lang__: is now driver based to support `php`, `ini`, `yaml` and `json` type language files.
 * __DB__: `cache()` now has the option not to cache empty resultsets.
 * __DB__: `where()` do now support closures to specify the where clause.
+* __DB__: Update now supports `limit()` and `order_by()`.
+* __DB__: now tries to reconnect when a disconnected DB connection is detected.
 * __DButil__: `create_database()` now supports 'IF NOT EXIST'.
+* __DButil__: Better support for the CONSTRAINT keyword.
+* __DButil__: new `add_foreign_key()` and `drop_foreign_key()` methods.
+* __Migrate__: now tracks individual migrations, so they don't have to have a sequence number anymore.
+* __File__: `download()` now allows you to continue processing after calling it.
+* __Event__: shutdown events are now also executed after `exit` and `die` statements.
 
 ### Packages
 
