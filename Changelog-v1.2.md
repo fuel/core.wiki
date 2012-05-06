@@ -64,4 +64,19 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 
 ### Packages
 
-(empty)
+* __Auth__: Auth login drivers no have a `validate_user` method to validate a user/password without setting up a logged-in session.
+* __Auth__: SimpleAuth `SimpleUserUpdateException`s are now numbered to be able to identify the exact error after catching the exception.
+* __Oil__: Use `phpunit.xml` from `APPPATH` if present when running unit tests.
+* __Oil__: Reinstated `oil package` command to install packages from git repositories.
+* __Oil__: You can define the environment the command has to run in using the `-env` commandline switch.
+* __Oil__: Scaffolding now supports both `Model_Crud` and `Orm\Model`.
+* __Oil__: Scaffolding now supports adding created-at and updated-at.
+* __Oil__: Scaffolding now supports skipping the creation of a migration file using `-no-migration`.
+* __Email__: Now handles SMTP timeouts properly.
+* __Email__: You can now specify the return address.
+* __Orm__: New model method `is_fetched()` checks if relation data is fetched without triggering a new query.
+* __Orm__: Validation section of the properties has a new key `skip` to indicate the field should not be validated.
+
+
+
+
