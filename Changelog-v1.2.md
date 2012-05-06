@@ -1,55 +1,55 @@
 This keeps track of important changes to the 1.x branch. Important changes that need extra attention when releasing v1.2.
 
-### Removed code deprecated in 1.1
+### Removed code (because it was deprecated in v1.1)
 
-* All factory() methods. Are replaced by forge().
-* __Agent__::is_mobile(). Replaced by Agent::is_mobiledevice().
-* __Arr__::element(). Replaced by Arr::get().
-* __Arr__::elements(). Replaced by Arr::get().
-* __Arr__::replace_keys(). Replaced by Arr::replace_key().
+* All `factory()` methods. The have been replaced by `forge()`.
+* __Agent__::is_mobile(). Replaced by `is_mobiledevice()`.
+* __Arr__::element(). Replaced by `get()`.
+* __Arr__::elements(). Replaced by `get()`.
+* __Arr__::replace_keys(). Replaced by `replace_key()`.
 * __Controller__::render(). Is no longer used as actions need to return a Response object now.
 * __Database_Connection__::transactional(). Was already a NOOP.
 * __DB__::transactional(). Called Database_Connection::transactional().
-* __Fieldset__::errors(). Replaced by Fieldset::error().
-* __Fieldset__::repopulate(). Undocumented parameter was removed, functionality is offered by Fieldset::populate().
-* __Fuel__::find_file(). Replaced by Finder::search().
-* __Fuel__::list_files(). Replaced by Finder::instance()->list_files().
-* __Fuel__::add_path(). Was used by find_file(), no longer needed.
-* __Fuel__::get_paths(). Was used by find_file(), no longer needed.
-* __Fuel__::add_package(). Replaced by Package::load().
-* __Fuel__::remove_package(). Replaced by Package::unload().
-* __Fuel_Exception__ class. Replaced by FuelException.
-* __Input__::get_post(). Replaced by Input::param().
-* __Lang__::line(). Replaced by Lang::get().
-* __Request404Exception__ class. Is replaced by HttpNotFoundException.
-* __Uri__ properties $uri and $segments are now protected. Use Uri::get() and Uri::get_segment() / Uri::get_segments().
-* __Validation__::errors(). Replaced by Validation::error().
-* __Viewmodel__ property $_template. Is replaced by $_view.
-* __Viewmodel__::set_template(). Replaced by Viewmodel::set_view().
+* __Fieldset__::errors(). Replaced by `error()`.
+* __Fieldset__::repopulate(). Undocumented parameter was removed, functionality is offered by `populate()`.
+* __Fuel__::find_file(). Replaced by `Finder::search()`.
+* __Fuel__::list_files(). Replaced by `Finder::instance()->list_files()`.
+* __Fuel__::add_path(). Was used by `find_file()`, no longer needed.
+* __Fuel__::get_paths(). Was used by `find_file()`, no longer needed.
+* __Fuel__::add_package(). Replaced by `Package::load()`.
+* __Fuel__::remove_package(). Replaced by `Package::unload()`.
+* __Fuel_Exception__ class. Replaced by `FuelException`.
+* __Input__::get_post(). Replaced by `param()`.
+* __Lang__::line(). Replaced by `get()`.
+* __Request404Exception__ class. Is replaced by `HttpNotFoundException`.
+* __Uri__ properties $uri and $segments are now protected. Use Uri::get() and Uri::get_segment() or Uri::get_segments().
+* __Validation__::errors(). Replaced by `error()`.
+* __Viewmodel__ property $_template. Is replaced by `$_view`.
+* __Viewmodel__::set_template(). Replaced by `set_view()`.
 
-### Code deprecated, to be removed in 1.3
+### Code deprecated in v1.2 (to be removed in v1.3)
 
-* __Pagination__: Class will be removed and replaced by a new `Paginate` class
-* __Fuel__::add_module(). Is replaced by Module::load().
-* __Fuel__::module_exists(). Is replaced by Module::exists().
-* __Theme__::asset(). Replaced by Theme::asset_path().
-* __Theme__::info(). Replaced by Theme::get_info().
-* __Theme__::all_info(). Replaced by Theme::load_info().
+* __Pagination__: Class will be removed and replaced by a new `Paginate` class.
+* __Fuel__::add_module(). Is replaced by `Module::load()`.
+* __Fuel__::module_exists(). Is replaced by `Module::exists()`.
+* __Theme__::asset(). Replaced by `asset_path()`.
+* __Theme__::info(). Replaced by `get_info()`.
+* __Theme__::all_info(). Replaced by `load_info()`.
 
 ### Security related
 
-* Security class now requires you to define the `security.output_filter` application config setting. An exception is thrown if it isn't present.
+* Security class now __requires__ you to define the `security.output_filter` application config setting. An exception is thrown if it isn't present.
 * Security::htmlentities() now defaults to use ENT_QUOTES instead of ENT_COMPAT as flag. This is configurable in the second argument for the method and the default can be overwritten in config as `security.htmlentities_flags`.
 
 ### System changes
 
-* __Controller__: action methods, or the controllers after() method if present, now must return a Response object.
-* __Controller__: before() and after() methods are now optional, as documented.
-* __Controller_Hybrid__: combine`Controller_Template` and `Controller_Rest` in a single base controller.
+* __Controller__: action methods, or the controllers `after()` method if present, now must return a `Response` object.
+* __Controller__: `before()` and `after()` methods are now optional, as documented.
+* __Controller_Hybrid__: combines `Controller_Template` and `Controller_Rest` in a single base controller for mixed HTTP and REST responses.
 * __Controller_Rest__: added a fallback to `"action_"` when no HTTP method action is found.
-* __Controller_Rest__: you can now define custom HTTP status codes
-* __Controller_Template__: the $auto_render setting has been removed, to prevent rendering return whatever you want to use instead.
-* __Database__: The PDO driver now supports list_columns().
+* __Controller_Rest__: you can now define custom HTTP status codes.
+* __Controller_Template__: the `$auto_render` setting has been removed, to prevent rendering return whatever you want to use instead.
+* __Database__: The PDO driver now supports `list_columns()`.
 * __Module__: new `Module` class to load or unload modules.
 * __Uri__: the URL extension is no longer part of the URI. A new `extension()` method allows you to fetch it.
 * __Request__: `Request_Curl` now properly deals with succesful requests that return a 4xx or 5xx HTTP status.
@@ -58,8 +58,8 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 
 ### Specific classes
 
-* __Arr__: `Arr::to_assoc()` now throws a BadMethodCallException on bad input
-* __Arr__: `Arr::assoc_to_keyval()` now requires all parameters and first parameter must be an array or implement `Iterator`
+* __Arr__: `Arr::to_assoc()` now throws a BadMethodCallException on bad input.
+* __Arr__: `Arr::assoc_to_keyval()` now requires all parameters and first parameter must be an array or implement `Iterator`.
 * __Arr__: Added `reverse_flatten()`, `is_assoc()` and `insert_before_key()` methods.
 * __Arr__: Added `in_array_recursive()` to do a recursive `in_array()` lookup.
 * __Asset__: Separated into the static front (`Asset`) and dynamic instance (`Asset_Instance`).
