@@ -104,6 +104,7 @@ __Fieldset__: added `add_before()` and `add_after()` methods to insert a new fie
 * __Theme__: now supports installation outside the docroot (for views).
 * __Theme__: now uses the `Asset` class to load theme assets.
 * __Theme__: instances now support templates, template partials and partial chrome templates.
+* __Validation__: You can now disable fallback to global input using the 'validation.global_input_fallback' config setting.
 
 ### Packages
 
