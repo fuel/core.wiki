@@ -93,6 +93,7 @@ __Fieldset__: added `add_before()` and `add_after()` methods to insert a new fie
 * __Lang__: `load()` method now supports overwriting when merging language files.
 * __Lang__: now allow you to load a file by FQFN.
 * __Lang__: is now driver based to support `php`, `ini`, `yaml` and `json` type language files.
+* __Lang__: language files can now be saved (as `php`, `ini`, `yaml` or `json`) using `save()`.
 * __Migrate__: now tracks individual migrations, so they don't have to have a sequence number anymore.
 * __Model_Crud__: now supports `created_at` and `updated_at` fields, like `ORM\Model` does.
 * __Profiler__: profiler logging methods are now NO-OP's when the profiler is not loaded.
