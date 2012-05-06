@@ -49,7 +49,9 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 
 ### Specific classes
 
-* __Arr__: `Arr::to_assoc()` now throws a BadMethodCallException on bad input, `Arr::assoc_to_keyval()` now requires all parameters and first parameter must be an array or implement `Iterator`, Added `reverse_flatten` method.
+* __Arr__: `Arr::to_assoc()` now throws a BadMethodCallException on bad input
+* __Arr__: `Arr::assoc_to_keyval()` now requires all parameters and first parameter must be an array or implement `Iterator`
+* __Arr__: Added `reverse_flatten()`, `is_assoc()` and `insert_before_key()` methods.
 * __Asset__: Separated into the static front (`Asset`) and dynamic instance (`Asset_Instance`).
 * __Database__: The PDO driver now supports list_columns().
 * __Date__: All fuel notices have been replaced by `UnexpectedValueException`s.
@@ -61,16 +63,27 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 * __Session__: Added session task to create and remove sessions table.
 * __Controller_Hybrid__: combine`Controller_Template` and `Controller_Rest` in a single base controller.
 * __Controller_Rest__: added a fallback to `"action_"` when no HTTP method action is found.
+* __Controller_Rest__: you can now define custom HTTP status codes
 * __Inflector__: now supports Hungarian accepted characters when converting to ascii.
 * __Cli__: now supports ANSICON on Windows for colored commandline output.
 * __Profiler__: profiler logging methods are now NO-OP's when the profiler is not loaded.
-* __Asset__: now supports multiple instances so you can load assets from different locations.
-* __Theme__: now supports multiple instances.
+* __Asset__: Separated into the static front (`Asset`) and dynamic instance (`Asset_Instance`).
+* __Asset__: `css()`, `js()` and `img()` methods are now chainable.
+* __Asset__: you can now specify a URL as location, for CDN support.
+* __Theme__: Separated into the static front (`Theme`) and dynamic instance (`Theme_Instance`).
 * __Theme__: now supports installation outside the docroot (for views)
 * __Theme__: now uses the `Asset` class to load theme assets
 * __Input__: `method()` now supports the `X-HTTP-Method-Override` header.
 * __Model_Crud__: now supports `created_at` and `updated_at` fields, like `ORM\Model` does.
 * __Profiler__: now writes it's output under the page content, instead of using an overlay.
+* __Lang__: `load()` method now supports overwriting when merging language files.
+* __Config__: now allow you to load a file by FQFN.
+* __Lang__: now allow you to load a file by FQFN.
+* __DB__: `cache()` now has the option not to cache empty resultsets.
+* __Uri__: the URL extension is no longer part of the URI. A new `extension()` method allows you to fetch it.
+* __Request__: `Request_Curl` now properly deals with succesful requests that return a 4xx or 5xx HTTP status.
+* __Request__: `Request_Curl` and `Request_Soap` now supports returning header information. A `get_headers()` has been added to fetch them manually.
+* __DButil__: `create_database()` now supports 'IF NOT EXIST'.
 
 ### Packages
 
@@ -82,6 +95,7 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 * __Oil__: Scaffolding now supports both `Model_Crud` and `Orm\Model`.
 * __Oil__: Scaffolding now supports adding created-at and updated-at.
 * __Oil__: Scaffolding now supports skipping the creation of a migration file using `-no-migration`.
+* __Oil__: There is now a core task to generate the table for the database session store.
 * __Email__: Now handles SMTP timeouts properly.
 * __Email__: You can now specify the return address.
 * __Orm__: New model method `is_fetched()` checks if relation data is fetched without triggering a new query.
