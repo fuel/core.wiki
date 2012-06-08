@@ -2,6 +2,8 @@
 
 Pages to keep track of big changes for next release that need extra attention in release blog.
 
+* [[Changelog v1.3]]
+* [[Changelog v1.2.1]]
 * [[Changelog v1.2]]
 * [[Changelog v1.1]]
 
@@ -19,8 +21,7 @@ Here the core devs will collaborate on writing documents that describe new featu
 
 ### Finished
 
-* [[Lang class changes]] (1.1)
-* [[Syntax Changes]] (1.1)
+(none yet)
 
 ### Template for a new proposal
 
