@@ -52,3 +52,5 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 * __Orm__: New model method `register_observer()` and `unregister_observer()` to define new observers at runtime.
 * __Orm__: Added support for `where` and `order_by` clauses to relation conditions.
 * __Orm__: `set()` method has been updated to provide the same API as **Model_Crud**.
+* __Orm__: PK's are now typecast on retrieval if a type has been defined in the properties.
+* __Orm__: Update query code has been improved for better support of PostgreSQL.
