@@ -2,7 +2,7 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 
 ### Removed code (because it was deprecated in v1.2)
 
-* __Controller__: Deprecated `$response` property has been removed from all base controller classes. All controller actions now HAVE TO return their results, either a `Response` object, or something that can be cast to string.
+* __Controller__: Deprecated `$response` property has been removed from all base controller classes. All controller actions now HAVE TO return their results, either a `Response` object, or something that can be cast to string. If you are still on pre v1.2 controller code, your application will **NO LONGER** work after the upgrade to v1.3.
 
 ### Code deprecated in v1.3 (to be removed in v1.4)
 
