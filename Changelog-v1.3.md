@@ -19,7 +19,6 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 * __Upload__: Now allows you to set custom messages in validation callbacks.
 * __Config__: `Config::load` now always returns the loaded configuration.
 * __Pagination__: Now uses anchors for all pagination enties, which allows for better styling.
-* __Pagination__: Added `attrs` keys to the configuration to define custom anchor attributes.
 
 ### Specific classes
 
@@ -41,6 +40,7 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 * __Log__: Now allows you to configure an array of specific log levels to log.
 * __Migrate__: Now supports multiple package paths.
 * __Mongo_Db__: `Mongo_Db::get_collection` has been added.
+* __Pagination__: Added `attrs` keys to the configuration to define custom anchor attributes.
 * __Redis__: Added support for connection timeouts through the new `timeout` config key.
 * __Str__: `Str::starts_with` has been added.
 * __Str__: `Str::ends_with` has been added.
