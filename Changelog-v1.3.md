@@ -18,7 +18,6 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 * __Debug___: You can now modify the default display behaviour of `dump()` through `Debug::$js_toggle_open`.
 * __Upload__: Now allows you to set custom messages in validation callbacks.
 * __Config__: `Config::load` now always returns the loaded configuration.
-* __DB__: Added support for compressed MySQL connections through the new `compress` config key.
 * __Pagination__: Now uses anchors for all pagination enties, which allows for better styling.
 * __Pagination__: Added `attrs` keys to the configuration to define custom anchor attributes.
 
@@ -31,6 +30,7 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 * __Asset__: `Asset::find_file` has been added.
 * __Asset__: `Asset::add_type` has been added.
 * __DB__: `DB::in_transaction` has been added.
+* __DB__: Added support for compressed MySQL connections through the new `compress` config key.
 * __Error__: PHP notices/warnings/errors are now caught and thrown as an Exception.
 * __Event__: The Event class has been converted to be instance based.
 * __Fieldset__: You can now choose to overwrite existing options when using `set_options`.
@@ -41,6 +41,7 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 * __Log__: Now allows you to configure an array of specific log levels to log.
 * __Migrate__: Now supports multiple package paths.
 * __Mongo_Db__: `Mongo_Db::get_collection` has been added.
+* __Redis__: Added support for connection timeouts through the new `timeout` config key.
 * __Str__: `Str::starts_with` has been added.
 * __Str__: `Str::ends_with` has been added.
 * __Str__: `Str::is_json` has been added.
@@ -49,8 +50,13 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 
 ### Packages
 
+* __Auth__: `get_profile_fields()` now allows you to fetch a single profile field.
+* __Email__: New `NoOp` email driver allows testing without sending emails out.
+* __Oil__: Now returns a non-zero exit code on failures.
+* __Oil__: Added support for PHPunit clover, text and phpformat Code Coverage methods.
 * __Orm__: New model method `register_observer()` and `unregister_observer()` to define new observers at runtime.
 * __Orm__: Added support for `where` and `order_by` clauses to relation conditions.
 * __Orm__: `set()` method has been updated to provide the same API as **Model_Crud**.
 * __Orm__: PK's are now typecast on retrieval if a type has been defined in the properties.
 * __Orm__: Update query code has been improved for better support of PostgreSQL.
+* __Parse__: Smarty driver now supports the `plugin_dir` path.
