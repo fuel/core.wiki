@@ -1,8 +1,8 @@
-This keeps track of important changes to the 1.x branch. Important changes that need extra attention when releasing v1.3.
+This keeps track of important changes to the 1.x branch. Important changes that need extra attention when releasing v1.3. Besides these changes there were lots of bug fixes and core and speed improvements.
 
 ### Removed code (because it was deprecated in v1.2)
 
-(none)
+* __Controller__: Deprecated `$response` property has been removed from all base controller classes. All controller actions now HAVE TO return their results, either a `Response` object, or something that can be cast to string.
 
 ### Code deprecated in v1.3 (to be removed in v1.4)
 
@@ -10,16 +10,42 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 
 ### Security related
 
-(none)
+* __PHPSecLib__: Has been updated to v0.2.2.
+* __HTMLawed__: Has been updated to v1.1.12.
 
 ### System changes
 
-(none)
+* __Debug___: You can now modify the default display behaviour of `dump()` through `Debug::$js_toggle_open`.
+* __Upload__: Now allows you to set custom messages in validation callbacks.
+* __Config__: `Config::load` now always returns the loaded configuration.
+* __DB__: Added support for compressed MySQL connections through the new `compress` config key.
+* __Pagination__: Now uses anchors for all pagination enties, which allows for better styling.
+* __Pagination__: Added `attrs` keys to the configuration to define custom anchor attributes.
 
 ### Specific classes
 
 * __Arr__: `Arr::pluck` has been added.
+* __Arr__: `Arr::remove_prefixed` has been added.
+* __Arr__: `Arr::insert_assoc` has been added.
+* __Asset__: Has been updated to work better on Windows.
+* __Asset__: `Asset::find_file` has been added.
+* __Asset__: `Asset::add_type` has been added.
+* __DB__: `DB::in_transaction` has been added.
+* __Error__: PHP notices/warnings/errors are now caught and thrown as an Exception.
 * __Event__: The Event class has been converted to be instance based.
+* __Fieldset__: You can now choose to overwrite existing options when using `set_options`.
+* __File__: download() has been made to work when shutdown events are defined that set headers.
+* __Image__: New option on load() to force a file extension.
+* __Format__: CSV file handling has been improved.
+* __Log__: Now supports custom log levels.
+* __Log__: Now allows you to configure an array of specific log levels to log.
+* __Migrate__: Now supports multiple package paths.
+* __Mongo_Db__: `Mongo_Db::get_collection` has been added.
+* __Str__: `Str::starts_with` has been added.
+* __Str__: `Str::ends_with` has been added.
+* __Str__: `Str::is_json` has been added.
+* __Str__: `Str::is_html` has been added.
+* __Str__: `Str::is_serialized` has been added.
 
 ### Packages
 
