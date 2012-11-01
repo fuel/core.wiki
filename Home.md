@@ -2,6 +2,7 @@
 
 Pages to keep track of big changes for next release that need extra attention in release blog.
 
+* [[Changelog v1.4]] (draft !)
 * [[Changelog v1.3]]
 * [[Changelog v1.2.1]]
 * [[Changelog v1.2]]
@@ -13,7 +14,7 @@ Here the core devs will collaborate on writing documents that describe new featu
 
 ### Proposals currently under review
 
-* [[QueryBuilder rewrite]] *postponed to 2.0*
+(none yet)
 
 ### Waiting to be implemented
 
@@ -21,7 +22,7 @@ Here the core devs will collaborate on writing documents that describe new featu
 
 ### Finished
 
-(none yet)
+* [[QueryBuilder rewrite]] Finished, see http://github.com/FrenkyNet/Cabinet
 
 ### Template for a new proposal
 
