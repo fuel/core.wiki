@@ -4,7 +4,7 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 
 * tbd
 
-### Code deprecated in v1.5 (to be removed in the next release)
+### Code deprecated in v1.4 (to be removed in the next release)
 
 * tbd
 
