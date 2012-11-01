@@ -1,4 +1,4 @@
-This keeps track of important changes to the 1.x branch. Important changes that need extra attention when releasing v1.3. Besides these changes there were lots of bug fixes and core and speed improvements.
+This keeps track of important changes to the 1.x branch. Important changes that need extra attention when releasing v1.4. Besides these changes there were lots of bug fixes and core and speed improvements.
 
 ### Removed code (because it was deprecated in v1.3)
 
