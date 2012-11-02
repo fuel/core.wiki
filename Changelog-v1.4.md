@@ -1,5 +1,7 @@
 This keeps track of important changes to the 1.x branch. Important changes that need extra attention when releasing v1.4. Besides these changes there were lots of bug fixes and core and speed improvements.
 
+When you decide to upgrade to a new version, pay attention to the changes documented in this changelog, and the upgrade procedures [documented](http://docs.fuelphp.com/installation/upgrade.html).
+
 ### Important fixes or changes
 
 * fixed DB class error about missing __PDO::MYSQL_ATTR_COMPRESS__ constant
