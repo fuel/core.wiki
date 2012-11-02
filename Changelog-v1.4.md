@@ -50,6 +50,7 @@ This release features a new Pagination class that isn't completely backward comp
 * __Format__: Added JSONP support.
 * __FTP__: Now supports a timeout on the connect.
 * __Image__: Fixed forcing an image extension when using ImageMagick.
+* __Inflector__: ``friendly_title()`` now has the option not to filter non-latin characters.
 * __Input__: Fixed skipping IP validation when reserved_IP ranges were excluded.
 * __Lang__: Now supports multiple languages concurrently. Loaded files for a given language code will no longer be overwritten when you switch the active language.
 * __Lang__: ``load()`` method now also returns the loaded group on subsequent calls.
