@@ -63,6 +63,7 @@ This release features a new Pagination class that isn't completely backward comp
 * __Session__: Fixed passing a session cookie via POST to allow access to the session by flash objects.
 * __Session__: Added support for dot_notation to ``get_flash()``.
 * __Session__: Fixed flash variables not being stored when retrieved in the same request.
+* __Session__: Fixed session key data not available for new sessions until after a page reload.
 * __Str__: Now has an ``is_xml()`` method.
 * __Theme__: Is now module aware, and can prefix view paths with the current module name.
 * __Upload__: ``process()`` now throws an exception if ``$_FILES`` does not exist (due to missing form enctype)
