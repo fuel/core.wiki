@@ -78,6 +78,7 @@ This release features a new Pagination class that isn't completely backward comp
 * __Oil__: Added support for Viewmodels to scaffolding.
 * __Oil__: Fixed errors on ``false`` results in the console.
 * __Oil__: Added support for "drop_{field}_from_{table}" to migrations.
+* __Oil__: oil -v now also displays the current environment setting.
 * __Orm__: Fixed PK overwrite issue when PK is not auto_increment.
 * __Orm__: Observer_Slug now supports the ``before_update`` trigger.
 * __Orm__: Added support for filter conditions to the model through the ``$_conditions`` property.
