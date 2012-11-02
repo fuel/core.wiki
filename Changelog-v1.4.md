@@ -6,6 +6,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 * fixed DB class error about missing __PDO::MYSQL_ATTR_COMPRESS__ constant
 * you are now __REQUIRED__ to set a correct php timezone. The FuelPHP default value of 'UTC' has been removed, as it would cause date conversion errors that are difficult to find. Most notable, you will have issues with session and cookie expiration.
+* __ALL__ default configuration has been moved to core/config. Only use the app/config folder for application specific overrides of default values, or for custom configuration.
 
 ### Backward compability notes
 
