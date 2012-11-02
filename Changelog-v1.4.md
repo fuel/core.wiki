@@ -15,7 +15,7 @@ This release features a new Pagination class that isn't completely backward comp
 
 ### Code deprecated in v1.4 (to be removed in the next release)
 
-* __Orm\Model__: Using the find() method without parameters is deprecated. Use query() instead.
+* __Orm\Model__: Using the ``find()`` method without parameters is deprecated. Use ``query()`` instead.
 
 ### Security related
 
@@ -26,7 +26,7 @@ This release features a new Pagination class that isn't completely backward comp
 * __Config__ and __Lang__ loading with forced reload now bypasses the file cache and always reload.
 * __Controller_Hybrid__: Is now fully hybrid, with support for get/post methods, and no longer restricted to ajax calls when returning json.
 * __Fieldset__, __Form__ and __Validation__ now have full support for input tags using array notation.
-* __Input__ and __Route__ now support a new configuration key 'routing.strip_extension' to control wether or not the extension must be stripped from the URI.
+* __Input__ and __Route__ now support a new configuration key ``routing.strip_extension`` to control wether or not the extension must be stripped from the URI.
 * __Lang__: fixed double loading of language files when the active and fallback language are the same.
 * __Pagination__: Class completely rewritten, now with instance and template support.
 * __Uri__: Has improved extension processing, and now handles dots in URI parameters correctly.
@@ -36,40 +36,55 @@ This release features a new Pagination class that isn't completely backward comp
 
 * __Asset__: DOCROOT can now be specified as the asset root path (by using "").
 * __Controller_Rest__: Now allows you to specify a basenode when returning XML.
-* __DB__: select() now has an option to reset previous selects.
-* __DB__: Added error_info() to return information about the last error that occurred.
-* __DB__: join() can now be used without conditions for a full join.
-* __DB__: group_by() now supports passing an array of columns.
-* __Fieldset__: New enable()/disable() methods to control which fields will be build.
-* __Fieldset__: New get_name() method allows retrieval of the fieldset object name.
-* __Fieldset__: set_config() and get_config() now support dot-notation for accessing config values.
+* __DB__: ``select()`` now has an option to reset previous selects.
+* __DB__: Added ``error_info()`` to return information about the last error that occurred.
+* __DB__: ``join()`` can now be used without conditions for a full join.
+* __DB__: ``group_by()`` now supports passing an array of columns.
+* __Fieldset__: New ``enable()``/``disable()`` methods to control which fields will be build.
+* __Fieldset__: New ``get_name()`` method allows retrieval of the fieldset object name.
+* __Fieldset__: ``set_config()`` and ``get_config()`` now support dot-notation for accessing config values.
 * __Finder__: Fixed PHP notices after removing a finder search path.
 * __Format__: Added JSONP support.
 * __FTP__: Now supports a timeout on the connect.
 * __Image__: Fixed forcing an image extension when using ImageMagick.
 * __Input__: Fixed skipping IP validation when reserved_IP ranges were excluded.
 * __Lang__: Now supports multiple languages concurrently. Loaded files for a given language code will no longer be overwritten when you switch the active language.
-* __Lang__: load() method now also returns the loaded group on subsequent calls.
+* __Lang__: ``load()`` method now also returns the loaded group on subsequent calls.
 * __Migrate__: Fixed PHP notice when a non-existent package was specified.
 * __Migrate__: An up or down migration can now be rejected by returning ``false``.
 * __Migrate__: Added support for processing out-of-sequence migrations.
-* __Redis__: Bow has a forge() method to create multiple instances.
+* __Redis__: Now has a ``forge()`` method to create multiple instances.
 * __Redis__: Added support for Redis authentication.
 * __Response__: If the body contains an array it will be converted to a string representation before outputting it.
 * __Router__: Re-introduced support for routing using URI extensions.
 * __Session__: Fixed passing a session cookie via POST to allow access to the session by flash objects.
-* __Session__: Added support for dot_notation to get_flash().
-* __Str__: Now has an is_xml() method.
+* __Session__: Added support for dot_notation to ``get_flash()``.
+* __Str__: Now has an ``is_xml()`` method.
 * __Theme__: Is now module aware, and can prefix view paths with the current module name.
-* __Upload__: process() now throws an exception if $_FILES does not exist (due to missing form enctype)
-* __View__: get() now returns all variables set when no variable name is given.
-* __Viewmodel__: get() now returns all variables set when no variable name is given.
+* __Upload__: ``process()`` now throws an exception if ``$_FILES`` does not exist (due to missing form enctype)
+* __View__: ``get()`` now returns all variables set when no variable name is given.
+* __Viewmodel__: ``get()`` now returns all variables set when no variable name is given.
 
 ### Packages
 
-* __Auth__: tbd
-* __Email__: tbd
-* __Oil__: tbd
-* __Oil__: tbd
-* __Orm__: tbd
-* __Parse__: tbd
+* __Auth__: No changes.
+* __Email__: Added a Noop dummy driver, which can be used to prevent test emails going out.
+* __Oil__: Added "generate TASK" option to generate task classes.
+* __Oil__: Added support for Viewmodels to scaffolding.
+* __Oil__: Fixed errors on ``false`` results in the console.
+* __Oil__: Added support for "drop_{field}_from_{table}" to migrations.
+* __Orm__: Fixed PK overwrite issue when PK is not auto_increment.
+* __Orm__: Observer_Slug now supports the ``before_update`` trigger.
+* __Orm__: Added support for filter conditions to the model through the ``$_conditions`` property.
+* __Orm__: Fixed incorrect sequence of multiple ``order_by()`` clauses.
+* __Orm__: Implemented full support for partial selects.
+* __Orm__: Fixed circular reference problem when using ``to_array()`` with included relations that self reference.
+* __Orm__: ``get_one`` now uses ``rows_limit()`` instead of ``limit()`` when set.
+* __Orm__: Model objects now support custom properties
+* __Orm__: Added support for custom properties to ``to_array()``
+* __Orm__: ``is_changed()`` now deals better with null values.
+* __Orm__: Introduced support for EAV containers (emulation of EAV via one or more related tables)
+* __Orm__: ``get_diff()`` now deals better with unset relations.
+* __Orm__: Relations of new objects can now be fetched if the FK is known.
+* __Orm__: Added support for ``group_by()``.
+* __Parser__: ``forge()`` functionality now equals that of ``View::forge()``.
