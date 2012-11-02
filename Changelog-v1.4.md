@@ -59,6 +59,7 @@ This release features a new Pagination class that isn't completely backward comp
 * __Redis__: Now has a ``forge()`` method to create multiple instances.
 * __Redis__: Added support for Redis authentication.
 * __Response__: If the body contains an array it will be converted to a string representation before outputting it.
+* __Response__: ``redirect()`` now supports wildcards in the URL.
 * __Router__: Re-introduced support for routing using URI extensions.
 * __Session__: Fixed passing a session cookie via POST to allow access to the session by flash objects.
 * __Session__: Added support for dot_notation to ``get_flash()``.
@@ -67,6 +68,7 @@ This release features a new Pagination class that isn't completely backward comp
 * __Str__: Now has an ``is_xml()`` method.
 * __Theme__: Is now module aware, and can prefix view paths with the current module name.
 * __Upload__: ``process()`` now throws an exception if ``$_FILES`` does not exist (due to missing form enctype)
+* __Uri__: New ``segment_replace()`` method allows for replacement of wildcards by current segments.
 * __View__: ``get()`` now returns all variables set when no variable name is given.
 * __Viewmodel__: ``get()`` now returns all variables set when no variable name is given.
 
