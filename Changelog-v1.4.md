@@ -37,6 +37,8 @@ This release features a new Pagination class that isn't completely backward comp
 
 ### Specific classes
 
+* __Arr__: New ``filter_suffixed()`` method to filter an array on key suffix.
+* __Arr__: New ``remove_suffixed()`` method to remove keys from an array based on key suffix.
 * __Asset__: DOCROOT can now be specified as the asset root path (by using "").
 * __Controller_Rest__: Now allows you to specify a basenode when returning XML.
 * __DB__: ``select()`` now has an option to reset previous selects.
