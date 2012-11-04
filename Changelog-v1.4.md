@@ -101,3 +101,4 @@ This release features a new Pagination class that isn't completely backward comp
 * __Orm__: Relations of new objects can now be fetched if the FK is known.
 * __Orm__: Added support for ``group_by()``.
 * __Parser__: ``forge()`` functionality now equals that of ``View::forge()``.
+* __Parser__: Markdown has been upgraded to v1.2.5.
