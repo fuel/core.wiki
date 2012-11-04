@@ -56,6 +56,7 @@ This release features a new Pagination class that isn't completely backward comp
 * __Input__: Fixed skipping IP validation when reserved_IP ranges were excluded.
 * __Lang__: Now supports multiple languages concurrently. Loaded files for a given language code will no longer be overwritten when you switch the active language.
 * __Lang__: ``load()`` method now also returns the loaded group on subsequent calls.
+* __Markdown__: Has been upgraded to v1.2.5.
 * __Migrate__: Fixed PHP notice when a non-existent package was specified.
 * __Migrate__: An up or down migration can now be rejected by returning ``false``.
 * __Migrate__: Added support for processing out-of-sequence migrations.
