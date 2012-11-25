@@ -24,13 +24,21 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 ### System changes
 
-* tbd
+* __Controller_Hybrid__: Now sets the correct content-type header on empty responses.
+* __Controller_Rest__: Now sets the correct content-type header on empty responses.
 
 ### Specific classes
 
+* __Arr__: New ``filter_recursive`` method, a recursive version of PHP's ``array_filter()`` function.
 * __Fieldset__: New ``set_tabular_form()`` method allows creation of one-to-many forms.
 * __Fieldset__: New ``get_tabular_form()`` method to check if a fieldset defines a tabular form.
+* __Inflector__: ``friendly_title()`` now has an option to deal with non-ascii characters.
+* __Inflector__: ``pluralize()`` now has an count parameter to return a singular value if the count is 1.
+* __Mongo_Db__: Will now log it's queries to the profiler if enabled.
+* __Session__: Now correctly erases the session cookie on a ``destroy``.
+* __Session__: Now silently (re)creates the session if data is present by no session is created.
 * __Uri__: ``to_assoc()`` now accepts a start parameter allowing you to skip leading segments.
+* __Validation__: Now has a new built-in rule 'numeric_between' allowing you to specify a range.
 
 ### Packages
 
