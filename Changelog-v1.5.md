@@ -9,6 +9,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 ### Backward compability notes
 
 * __Uri::to_assoc()__ no longer throws an exception with uneven segments, but returns ``null`` as value of the last segment
+* ORM __Model::find()__ no longer accepts ``null`` as only parameter. If you want to use that, you are now REQUIRED to also pass the options array (or an empty array).
 
 ### Removed code (because it was deprecated in v1.4 or earlier)
 
