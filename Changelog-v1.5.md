@@ -36,6 +36,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * __Inflector__: ``friendly_title()`` now has an option to deal with non-ascii characters.
 * __Inflector__: ``pluralize()`` now has an count parameter to return a singular value if the count is 1.
 * __Mongo_Db__: Will now log it's queries to the profiler if enabled.
+* __Pagination__: Now support pagination using a Query String variable.
 * __Session__: Now correctly erases the session cookie on a ``destroy``.
 * __Session__: Now silently (re)creates the session if data is present by no session is created.
 * __Uri__: ``to_assoc()`` now accepts a start parameter allowing you to skip leading segments.
