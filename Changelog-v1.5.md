@@ -31,6 +31,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 ### Specific classes
 
 * __Arr__: New ``filter_recursive`` method, a recursive version of PHP's ``array_filter()`` function.
+* __Debug::__ ``dump()`` method now html encodes string variables.
 * __Fieldset__: New ``set_tabular_form()`` method allows creation of one-to-many forms.
 * __Fieldset__: New ``get_tabular_form()`` method to check if a fieldset defines a tabular form.
 * __Inflector__: ``friendly_title()`` now has an option to deal with non-ascii characters.
