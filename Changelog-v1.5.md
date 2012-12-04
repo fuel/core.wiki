@@ -10,6 +10,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 * __Uri::to_assoc()__ no longer throws an exception with uneven segments, but returns ``null`` as value of the last segment
 * ORM __Model::find()__ no longer accepts ``null`` as only parameter. If you want to use that, you are now REQUIRED to also pass the options array (or an empty array).
+* Sessions have been refactored, all validation and validation data has been moved server side. Because of this, pre-1.5 sessions are not longer compatible.
 
 ### Removed code (because it was deprecated in v1.4 or earlier)
 
@@ -40,6 +41,8 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * __Pagination__: Now support pagination using a Query String variable.
 * __Session__: Now correctly erases the session cookie on a ``destroy``.
 * __Session__: Now silently (re)creates the session if data is present by no session is created.
+* __Session__: Cookie encryption can now be disabled using a session configuration key.
+* __Session__: Session cookie now only contains the session id. validation now happens server-side.
 * __Uri__: ``to_assoc()`` now accepts a start parameter allowing you to skip leading segments.
 * __Validation__: Now has a new built-in rule 'numeric_between' allowing you to specify a range.
 * __Database_Query_Builder_Join__: Now supports both AND and ON chaining of join condition.
