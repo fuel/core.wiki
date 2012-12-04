@@ -42,6 +42,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * __Session__: Now silently (re)creates the session if data is present by no session is created.
 * __Uri__: ``to_assoc()`` now accepts a start parameter allowing you to skip leading segments.
 * __Validation__: Now has a new built-in rule 'numeric_between' allowing you to specify a range.
+* __Database_Query_Builder_Join__: Now supports both AND and ON chaining of join condition.
 
 ### Packages
 
