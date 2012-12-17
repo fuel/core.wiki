@@ -52,4 +52,5 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 ### Packages
 
 * __Orm__: Supports the new tabular form fieldset in it's models.
+* __Orm__: ``find()`` options array now has support for 'group_by'.
 * __Oil__: Now has a config file that allows you to configure the location of phpunit.
