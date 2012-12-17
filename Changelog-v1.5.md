@@ -39,6 +39,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * __Inflector__: ``pluralize()`` now has an count parameter to return a singular value if the count is 1.
 * __Mongo_Db__: Will now log it's queries to the profiler if enabled.
 * __Pagination__: Now support pagination using a Query String variable.
+* __Pagination__: Now has support for first/last page links.
 * __Session__: Now correctly erases the session cookie on a ``destroy``.
 * __Session__: Now silently (re)creates the session if data is present by no session is created.
 * __Session__: Cookie encryption can now be disabled using a session configuration key.
