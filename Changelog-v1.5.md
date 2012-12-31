@@ -35,6 +35,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * __Debug:__ ``dump()`` method now html encodes string variables.
 * __Fieldset__: New ``set_tabular_form()`` method allows creation of one-to-many forms.
 * __Fieldset__: New ``get_tabular_form()`` method to check if a fieldset defines a tabular form.
+* __Image__: New ``flip()`` method for vertical/horizontal image flipping.
 * __Inflector__: ``friendly_title()`` now has an option to deal with non-ascii characters.
 * __Inflector__: ``pluralize()`` now has an count parameter to return a singular value if the count is 1.
 * __Mongo_Db__: Will now log it's queries to the profiler if enabled.
@@ -54,4 +55,8 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 * __Orm__: Supports the new tabular form fieldset in it's models.
 * __Orm__: ``find()`` options array now has support for 'group_by'.
+* __Orm__: New ``Model_Soft`` implements soft-delete functionality (thanks to Steve West).
+* __Orm__: ``from_array()`` can now also populate related objects.
+* __Oil__: ``oil install`` now installs packages without 'fuel_' prefix too.
+* __Oil__: scaffolding now supports subdirectories.
 * __Oil__: Now has a config file that allows you to configure the location of phpunit.
