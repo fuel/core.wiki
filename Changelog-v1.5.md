@@ -2,7 +2,7 @@ This keeps track of important changes to the 1.x branch. Important changes that 
 
 When you decide to upgrade to a new version, pay attention to the changes documented in this changelog, and the upgrade procedures [documented](http://docs.fuelphp.com/installation/upgrade.html).
 
-### Important fixes or changes
+### Important fixes, changes, notes. Read them carefully.
 
 * The "Undefined constant MYSQL_ATTR_COMPRESS" issue that pops up under certain conditions has been fixed.
 * It has been reported that under certain circumstances there might be issues with serialized data stored in the Auth user table, field "profile_fields", and the "payload" field in the sessions table. It is strongly advised to define those columns as "blob" to avoid these issues.
