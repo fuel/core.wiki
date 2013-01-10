@@ -4,7 +4,8 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 ### Important fixes or changes
 
-* tbd
+* The "Undefined constant MYSQL_ATTR_COMPRESS" issue that pops up under certain conditions has been fixed.
+* It has been reported that under certain circumstances there might be issues with serialized data stored in the Auth user table, field "profile_fields", and the "payload" field in the sessions table. It is strongly advised to define those columns as "blob" to avoid these issues.
 
 ### Backward compability notes
 
@@ -33,6 +34,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 * __Arr__: New ``filter_recursive`` method, a recursive version of PHP's ``array_filter()`` function.
 * __Debug:__ ``dump()`` method now html encodes string variables.
+* __Debug:__ ``dump()`` and ``inspect()`` can now be styled using CSS (a classname has been added to the div).
 * __Fieldset__: New ``set_tabular_form()`` method allows creation of one-to-many forms.
 * __Fieldset__: New ``get_tabular_form()`` method to check if a fieldset defines a tabular form.
 * __Image__: New ``flip()`` method for vertical/horizontal image flipping.
@@ -60,3 +62,4 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * __Oil__: ``oil install`` now installs packages without 'fuel_' prefix too.
 * __Oil__: scaffolding now supports subdirectories.
 * __Oil__: Now has a config file that allows you to configure the location of phpunit.
+* __Parser__: Twig driver has been updated to work with Twig v1.12.0.
