@@ -29,6 +29,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 * __Controller_Hybrid__: Now sets the correct content-type header on empty responses.
 * __Controller_Rest__: Now sets the correct content-type header on empty responses.
+* Migrations now allow you to define the DB connection to be used in the global migrations config file.
 
 ### Specific classes
 
