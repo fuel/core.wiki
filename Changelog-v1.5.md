@@ -40,7 +40,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * __Image__: New ``flip()`` method for vertical/horizontal image flipping.
 * __Inflector__: ``friendly_title()`` now has an option to deal with non-ascii characters.
 * __Inflector__: ``pluralize()`` now has an count parameter to return a singular value if the count is 1.
-* __Migrate__: Now allow you to define the DB connection to be used for migrations in the global migrations config file.
+* __Migrate__: Now allows you to define the DB connection to be used for migrations in the global migrations config file.
 * __Mongo_Db__: Will now log it's queries to the profiler if enabled.
 * __Pagination__: Now support pagination using a Query String variable.
 * __Pagination__: Now has support for first/last page links.
