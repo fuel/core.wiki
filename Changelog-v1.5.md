@@ -12,8 +12,8 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 * __Uri::to_assoc()__ no longer throws an exception with uneven segments, but returns ``null`` as value of the last segment
 * ORM __Model::find()__ no longer accepts ``null`` as only parameter. If you want to use that, you are now REQUIRED to also pass the options array (or an empty array).
-* Sessions have been refactored, all validation and validation data has been moved server side. Because of this, pre-1.5 sessions are not longer compatible.
-* The `Log` class has been removed and replaced by the `log` package. If you have extended the `Log` class in your application, you will have to extend `\Log\Log` instead, and check the compatibility of your changes. If they are about logging to other locations, you might want to look into the Monolog stream handlers instead.
+* __Sessions__ have been refactored, all validation and validation data has been moved server side. Because of this, pre-1.5 sessions are not longer compatible.
+* The __Log__ class has been removed and replaced by the __log package__. If you have extended the `Log` class in your application, you will have to extend `\Log\Log` instead, and check the compatibility of your changes. If they are about logging to other locations, you might want to look into the Monolog stream handlers instead.
 
 ### Removed code (because it was deprecated in v1.4 or earlier)
 
