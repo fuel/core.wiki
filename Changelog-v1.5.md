@@ -67,4 +67,5 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * __Oil__: ``oil install`` now installs packages without 'fuel_' prefix too.
 * __Oil__: scaffolding now supports subdirectories.
 * __Oil__: Now has a config file that allows you to configure the location of phpunit.
+* __Oil__: Now has a task `fromdb` that can generate models, migrations, scaffolding or admin from an existing database.
 * __Parser__: Twig driver has been updated to work with Twig v1.12.0.
