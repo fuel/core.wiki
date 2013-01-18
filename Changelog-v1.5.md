@@ -34,6 +34,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 ### Specific classes
 
+* __Agent__: Will now honour 301/302 redirects when trying to fetch the browscap file.
 * __Arr__: New ``filter_recursive`` method, a recursive version of PHP's ``array_filter()`` function.
 * __Debug:__ ``dump()`` method now html encodes string variables.
 * __Debug:__ ``dump()`` and ``inspect()`` can now be styled using CSS (a classname has been added to the div).
