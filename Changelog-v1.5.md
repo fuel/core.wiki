@@ -17,15 +17,15 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 ### Removed code (because it was deprecated in v1.4 or earlier)
 
-* tbd
+* ORM __Model::find()__ can no longer be used to construct queries using method chaining. Use  __Model::query()__ instead.
 
 ### Code deprecated in v1.5 (to be removed in the next release)
 
-* tbd
+* none
 
 ### Security related
 
-* tbd
+* none
 
 ### System changes
 
