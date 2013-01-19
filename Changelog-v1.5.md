@@ -44,6 +44,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * __Inflector__: ``friendly_title()`` now has an option to deal with non-ascii characters.
 * __Inflector__: ``pluralize()`` now has an count parameter to return a singular value if the count is 1.
 * __Migrate__: Now allows you to define the DB connection to be used for migrations in the global migrations config file.
+* __Model_Crud__: Now has a `$_write_connection` property to support master/slave database setups.
 * __Mongo_Db__: Will now log it's queries to the profiler if enabled.
 * __Mongo_Db__: Now has a method ``get_cursor()`` to directly get a mongodb cursor.
 * __Pagination__: Now support pagination using a Query String variable.
