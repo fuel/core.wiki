@@ -67,6 +67,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * __Orm__: ``find()`` options array now has support for 'group_by'.
 * __Orm__: New ``Model_Soft`` implements soft-delete functionality (thanks to Steve West).
 * __Orm__: ``from_array()`` can now also populate related objects.
+* __Orm__: `Model` now has a `$_write_connection` property to support master/slave database setups.
 * __Oil__: ``oil install`` now installs packages without 'fuel_' prefix too.
 * __Oil__: scaffolding now supports subdirectories.
 * __Oil__: Now has a config file that allows you to configure the location of phpunit.
