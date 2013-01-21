@@ -2,7 +2,8 @@
 
 Pages to keep track of big changes for next release that need extra attention in release blog.
 
-* [[Changelog v1.4]] (draft !)
+* [[Changelog v1.5]]
+* [[Changelog v1.4]]
 * [[Changelog v1.3]]
 * [[Changelog v1.2.1]]
 * [[Changelog v1.2]]
