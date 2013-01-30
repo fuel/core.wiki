@@ -6,7 +6,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 * The "Undefined constant MYSQL_ATTR_COMPRESS" issue that pops up under certain conditions has been fixed.
 * It has been reported that under certain circumstances there might be issues with serialized data stored in the Auth user table, field "profile_fields", and the "payload" field in the sessions table. It is strongly advised to define those columns as "blob" to avoid these issues.
-* A new `Log` package has been introduced in preparation for the transition to 2.0, which replaces the `Log` class.
+* A new `Log` package has been introduced in preparation for the transition to 2.0, which replaces the `Log` class. As it is a required by the core, you *MUST* add the Log class to your `always_load` manually if you are upgrading from a previous version!
 
 ### Backward compability notes
 
