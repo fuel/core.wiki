@@ -29,7 +29,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 ### Specific classes
 
-* tbd
+* __Arr__: New `search` method allows you to search for values in array structures, and get the (dot-notated) key returned.
 
 ### Packages
 
