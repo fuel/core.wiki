@@ -34,5 +34,5 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 ### Packages
 
-* __Auth__: Class names have been modified to match FuelPHP codeing standards.
+* __Auth__: Class names have been modified to match FuelPHP coding standards.
 * __Log__: The Log package, introduced in 1.5 as a temporary solution, has been removed again.
