@@ -10,7 +10,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 ### Backward compability notes
 
-* tbd
+* The names of the __Auth__ classes have been changed to comply with FuelPHP coding standards (`Auth_Login_Simpleauth` instead of `Auth_Login_SimpleAuth`), this can cause a class-not-found error if you have extended an Auth class in your application.
 
 ### Removed code (because it was deprecated in v1.5 or earlier)
 
