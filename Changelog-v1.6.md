@@ -7,6 +7,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * This release officially introduces Composer to FuelPHP. You will __have__ to install it, and run a 'php composer.phar update' to pull in any required packages. Without this step, __1.6 WILL NOT WORK!!!__
 * Class names in the __Auth__ package have been modified to match FuelPHP coding standards. Check your configuration ('SimpleAuth' is now 'Simpleauth'!) and any class extensions you have made.
 * The __Log__ functionality has been moved back in the core. If you are upgrading from 1.5, please remove the old 'Log' package from the ``always_load`` section in your ``config.php``, and remove the package from the packages folder.
+* The environment 'stage' has been renamed to 'staging', the corresponding constant to Fuel::STAGING.
 
 ### Backward compability notes
 
