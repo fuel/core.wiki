@@ -8,6 +8,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * Class names in the __Auth__ package have been modified to match FuelPHP coding standards. Check your configuration ('SimpleAuth' is now 'Simpleauth'!) and any class extensions you have made.
 * The __Log__ functionality has been moved back in the core. If you are upgrading from 1.5, please remove the old 'Log' package from the ``always_load`` section in your ``config.php``, and remove the package from the packages folder.
 * The environment 'stage' has been renamed to 'staging', the corresponding constant to Fuel::STAGING.
+* The ORM `validation_observer` now has multiple events. Do not define it without specifying which events to call, as it would cause validation to be called twice!
 
 ### Backward compability notes
 
@@ -37,3 +38,4 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 * __Auth__: Class names have been modified to match FuelPHP coding standards.
 * __Log__: The Log package, introduced in 1.5 as a temporary solution, has been removed again.
+* __Orm__: Validation observer now supports 'before_insert' and 'before_update'.
