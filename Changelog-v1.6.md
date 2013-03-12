@@ -33,6 +33,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 ### Specific classes
 
 * __Arr__: New `search` method allows you to search for values in array structures, and get the (dot-notated) key returned.
+* __Arr__: New `unique` method allows you to de-dup an array. Like array_unique(), but this one supports objects and closures, and doesn't sort the source array first.
 
 ### Packages
 
