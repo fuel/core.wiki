@@ -28,7 +28,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 ### System changes
 
-* tbd
+* The Markdown library has been upgraded to 1.2.6.
 
 ### Specific classes
 
