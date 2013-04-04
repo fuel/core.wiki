@@ -38,6 +38,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 ### Packages
 
 * __Auth__: Class names have been modified to match FuelPHP coding standards.
+* __Auth__: `update_user` now verifies if the new email address is unique before updating it.
 * __Log__: The Log package, introduced in 1.5 as a temporary solution, has been removed again.
 * __Orm__: Validation observer now supports 'before_insert' and 'before_update'.
 * __Orm__: Now correctly resets foreign keys if cascade_delete is false.
