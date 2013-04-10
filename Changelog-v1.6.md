@@ -24,7 +24,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 ### Security related
 
-* tbd
+* The default security filters have been removed from the core configuration, to allow you to define your own security filters. **Note:** if you're migration from previous versions and relied on this default config, make sure your app config file has the default security filters defined!
 
 ### System changes
 
