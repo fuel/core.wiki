@@ -8,15 +8,16 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * Class names in the __Auth__ package have been modified to match FuelPHP coding standards. Check your configuration ('SimpleAuth' is now 'Simpleauth'!) and any class extensions you have made.
 * The __Log__ functionality has been moved back in the core. If you are upgrading from 1.5, please remove the old 'Log' package from the ``always_load`` section in your ``config.php``, and remove the package from the packages folder.
 * The environment 'stage' has been renamed to 'staging', the corresponding constant to Fuel::STAGING.
-* The ORM `validation_observer` now has multiple events. Do not define it without specifying which events to call, as it would cause validation to be called twice!
 
 ### Backward compability notes
 
 * The names of the __Auth__ classes have been changed to comply with FuelPHP coding standards (`Auth_Login_Simpleauth` instead of `Auth_Login_SimpleAuth`), this can cause a class-not-found error if you have extended an Auth class in your application.
+* The ORM `validation_observer` now has multiple events. Do not define it without specifying which events to call, as it would cause validation to be called twice!
+* The __Orm__ behaviour with regards to relation assignments has been changed. Now, when you do an unset(), a set to NULL or array(), or you assign a new value, the previous relation will be unset. Regardless of whether you had fetched that relation or not. This might impact your application if you have used this 'bug' as a shortcut to adding additional objects to an existing relation!
 
 ### Removed code (because it was deprecated in v1.5 or earlier)
 
-* tbd
+* __Orm__: `find()` and `find(null)` functionality is now removed. Use `query()` instead.
 
 ### Code deprecated in v1.6 (to be removed in the next release)
 
@@ -39,6 +40,43 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 * __Auth__: Class names have been modified to match FuelPHP coding standards.
 * __Auth__: `update_user` now verifies if the new email address is unique before updating it.
+* __Auth__: Number of PBKDF2 iterations can now be configured in the auth config file.
+* __Auth__: Multiple concurrent user logins can now be configured through the driver configuration file.
+* __Auth__: Auth login drivers now set 'updated_at' correctly.
+* __Auth__: new `get` method allows unified access to all user properties.
+* __Auth__: new `groups` method which returns the list of all defined groups.
+* __Auth__: new `roles` method which returns the list of all defined roles.
+* __Auth__: new 'Ormauth' driver set that uses the database through ORM as datastore.
+* __Auth__: Package now contains migrations for both Simpleauth and Ormauth.
+* __Email__: Attachments can now be named.
 * __Log__: The Log package, introduced in 1.5 as a temporary solution, has been removed again.
+* __Oil__: Fixed redirect loop in the generated admin backend code.
+* __Oil__: Improved exception handling and reporting.
+* __Oil__: Added support for ORM soft-delete models.
+* __Oil__: Modified the scaffolding templates to work better with bootstrap.
+* __Oil__: New commandline options for PHPunit allow for more granular testing and logging.
 * __Orm__: Validation observer now supports 'before_insert' and 'before_update'.
 * __Orm__: Now correctly resets foreign keys if cascade_delete is false.
+* __Orm__: Added view support to count(), min() and max() queries.
+* __Orm__: min() and max() now return integers instead of strings.
+* __Orm__: Added temporal support (data versioning).
+* __Orm__: You can now test for existence of EAV attributes using isset().
+* __Orm__: Validation observer can now validate on insert and update too.
+* __Orm__: It is now allowed for models to have a FK as part of the PK.
+* __Orm__: You can now order a many_many result on an attribute in the through table.
+* __Orm__: You can now pass custom (non-column) data when forging a new model object.
+* __Orm__: Current relations are now properly unset when using unset() or a new assignment.
+* __Orm__: `from_array` now returns $this so you can chain on it.
+* __Orm__: `from_array` now allows you to load custom data.
+* __Orm__: `from_array` now allows you to load related objects from a multidimensional array.
+* __Orm__: Several speed improvements in Observer_Typing.
+* __Orm__: Observer_Typing float conversions are now locale aware.
+* __Orm__: Observer_Typing now uses property defaults on null values if defined.
+* __Orm__: Observer_Typing can now handle MySQL '0000-00-00 00:00:00' datetime values.
+* __Orm__: new `from_cache` method allows you to enable/disable object caching on a query.
+* __Orm__: 'join on' now works correctly as documented.
+* __Orm__: 'order_by' now works correctly when a subquery is generated.
+* __Orm__: `is_changed` now does loose-typing, so 1 => '1' doesn't trigger an update query anymore.
+* __Parser__: Added support for mthaml (HamlTwig)
+* __Parser__: Switched to using Composer for smarty, mustache, mthaml and twig template engines.
+* __Parser__: Markdown has been upgraded to 1.2.6.
