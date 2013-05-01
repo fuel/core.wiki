@@ -8,6 +8,9 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * Class names in the __Auth__ package have been modified to match FuelPHP coding standards. Check your configuration ('SimpleAuth' is now 'Simpleauth'!) and any class extensions you have made.
 * The __Log__ functionality has been moved back in the core. If you are upgrading from 1.5, please remove the old 'Log' package from the ``always_load`` section in your ``config.php``, and remove the package from the packages folder.
 * The environment 'stage' has been renamed to 'staging', the corresponding constant to Fuel::STAGING.
+* You now get a proper error message if your PHP timezone settings are not correctly configured.
+* You now get a proper error message if there is an issue with rights to the log file.
+* All code that creates files or directories has been rewritten to properly set the configured permission mask without using `umask()`, which is not thread-safe.
 
 ### Backward compability notes
 
@@ -30,11 +33,33 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 ### System changes
 
 * The Markdown library has been upgraded to 1.2.6.
+* The cache option in the global configuration now correctly caches finder paths to speedup file lookups.
+* Controller methods can now return 'false' or 'array()' as valid values, for use in HMVC requests.
+* Exceptions in shutdown event are now properly caught and handled.
 
 ### Specific classes
 
+* __Agent__: will now re-use an expired download if a new browscap file could not be downloaded.
 * __Arr__: New `search` method allows you to search for values in array structures, and get the (dot-notated) key returned.
 * __Arr__: New `unique` method allows you to de-dup an array. Like array_unique(), but this one supports objects and closures, and doesn't sort the source array first.
+* __Arr__: New `sum` method allows you to sum up specific values in a multi-dimensional array structure.
+* __Asset__: now generates the correct Asset URL when using a CDN.
+* __Controller_Rest__: now allows auth checks using a controller method (avoids `before()` or `router()` hacks).
+* __DB__: new `identifier` method allows you to properly quote an identifier for use in custom queries.
+* __DButil__: now supports the keyword "PRIMARY KEY" on field updates.
+* __Cache__: index mechanism has been refactored. Dependency checking now works properly when using APC, Memcached or Redis backends.
+* __Error__: a new configuration option allows you to render already generated output to be shown in error messages via the 'prior output' link, instead of the HTML.
+* __File__: `create_dir` method now works properly on Windows.
+* __Form__: `select` now doesn't use inline css to generate optgroups unless needed.
+* __Fieldset__: fixed generation of invalid labels.
+* __Html__: `anchor` method now generates URL's without a trailing slash.
+* __Input__: `uri` method now works properly on Windows.
+* __Lang__: `delete` method now works properly when passing a $group value.
+* __Pagination__: now generates the last link correctly.
+* __Profiler__: DB query profiling now includes a stack trace for every query to make it easier to find it in your code. 
+* __Router__: now supports protocol specific routes (http/https) in verb based route notation.
+* __Upload__: has been rewritten to use the FuelPHP v2 composer library.
+* __Viewmodel__: now calls `before` before rendering the view, instead of when constructing the object.
 
 ### Packages
 
