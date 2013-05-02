@@ -73,6 +73,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * __Auth__: new `roles` method which returns the list of all defined roles.
 * __Auth__: new 'Ormauth' driver set that uses the database through ORM as datastore.
 * __Auth__: Package now contains migrations for both Simpleauth and Ormauth.
+* __Auth__: New 'Simple2Orm' task can migrate your existing Simpleauth config to Ormauth.
 * __Email__: Attachments can now be named.
 * __Log__: The Log package, introduced in 1.5 as a temporary solution, has been removed again.
 * __Oil__: Fixed redirect loop in the generated admin backend code.
