@@ -46,6 +46,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * __Asset__: now generates the correct Asset URL when using a CDN.
 * __Controller_Rest__: now allows auth checks using a controller method (avoids `before()` or `router()` hacks).
 * __DB__: new `identifier` method allows you to properly quote an identifier for use in custom queries.
+* __DB__: the `Database_Transaction` class that was already deprecated in v1.2 has been removed. All drivers support transactions natively.
 * __DButil__: now supports the keyword "PRIMARY KEY" on field updates.
 * __Cache__: index mechanism has been refactored. Dependency checking now works properly when using APC, Memcached or Redis backends.
 * __Error__: a new configuration option allows you to render already generated output to be shown in error messages via the 'prior output' link, instead of the HTML.
