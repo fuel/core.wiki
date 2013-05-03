@@ -24,7 +24,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 ### Code deprecated in v1.6 (to be removed in the next release)
 
-* tbd
+* __ViewModel__: when determining the name of the ViewModel class to load, it will search for classes with and without the 'View_' prefix. This behaviour is deprecated, as of the next release ViewModel classes MUST be in classes/view, and MUST be prefixed with 'View_'.
 
 ### Security related
 
