@@ -61,6 +61,8 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * __Router__: now supports protocol specific routes (http/https) in verb based route notation.
 * __Upload__: has been rewritten to use the FuelPHP v2 composer library.
 * __Viewmodel__: now calls `before` before rendering the view, instead of when constructing the object.
+* __Viewmodel__: ViewModel class name is now correctly determined from the passed view name.
+* __Viewmodel__: Will now look in the global namespace for the ViewModel class if called from a module and not found in the module namespace.
 
 ### Packages
 
