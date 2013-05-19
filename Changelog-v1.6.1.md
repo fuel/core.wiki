@@ -1,4 +1,4 @@
-This keeps track of important changes to the 1.x branch. Important changes that need extra attention when uprading to v1.6.1. Besides these changes there were lots of bug fixes and core and speed improvements.
+This keeps track of important changes to the 1.x branch.
 
 When you decide to upgrade to a new version, pay attention to the changes documented in this changelog, and the upgrade procedures [documented](http://docs.fuelphp.com/installation/upgrade.html).
 
@@ -50,7 +50,7 @@ t.b.d.
 
 * __Auth__: Fixed typo in the Simpleauth migation file, causing a missing 'group' column
 * __Auth__: Ormauth's `create_user()` method now supports updating profile fields (which are mapped to EAV attributes) for compatibility with Simpleauth.
-* __Auth__: Now includes an __OpAuth__ interface to integrate OAuth authentication with Simpleauth or Ormauth.
+* __Auth__: Now includes an [OpAuth](http://opauth.org/) interface to integrate OAuth authentication with Simpleauth or Ormauth.
 * __Auth__: When running migrations for Ormauth, groups and roles created now mimic the functionality of Simpleauth.
 * __Oil__: Command processor updated to work from Windows' powershell.
 * __Oil__: The `refine()` method of the Command processor now accepts arguments so you can call it from code with the same arguments as from the commandline.
