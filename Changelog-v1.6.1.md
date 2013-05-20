@@ -45,6 +45,7 @@ t.b.d.
 * __Request_Curl__: Added support for the 'HEAD' method to the cURL driver.
 * __Response__: New `redirect_back()` method to redirect back to the previous page in your application.
 * __Session_Redis__ : Fixed recovering from expired sessions when using the Redis driver.
+* __Viewmodel__: New `get_view()` returns the associated View object.
 
 ### Packages
 
