@@ -59,6 +59,7 @@ t.b.d.
 * __Auth__: Ormauth's `create_user()` method now supports updating profile fields (which are mapped to EAV attributes) for compatibility with Simpleauth.
 * __Auth__: Now includes an [OpAuth](http://opauth.org/) interface to integrate OAuth authentication with Simpleauth or Ormauth.
 * __Auth__: When running migrations for Ormauth, groups and roles created now mimic the functionality of Simpleauth.
+* __Email__: Support added for pipelining, sending multiple emails out over a single connection. Currently only supported by the SMTP driver.
 * __Oil__: Command processor updated to work from Windows' powershell.
 * __Oil__: The `refine()` method of the Command processor now accepts arguments so you can call it from code with the same arguments as from the commandline.
 * __Oil__: new "--csrf" switch adds the CSRF token to generated forms.
