@@ -69,5 +69,6 @@ t.b.d.
 * __Orm__: You can now use `unset()` to delete an EAV attribute.
 * __Orm__: Several bugfixes in Model_Soft and Model_Temporal.
 * __Orm__: New "Nestedset" Model to work with nested sets (hierarchical structures).
+* __Orm__: No longer signals an insert failure if you don't use auto-increment PK's.
 * __Parser__: You can now call `Markdown::parse()` from within a Twig template.
 * __Parser__: You can now call `Session::get_flash()` and `Session::set_flash()` from within a Twig template.
