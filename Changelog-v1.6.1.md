@@ -61,6 +61,9 @@ t.b.d.
 * __Auth__: When running migrations for Ormauth, groups and roles created now mimic the functionality of Simpleauth.
 * __Oil__: Command processor updated to work from Windows' powershell.
 * __Oil__: The `refine()` method of the Command processor now accepts arguments so you can call it from code with the same arguments as from the commandline.
+* __Oil__: new "--csrf" switch adds the CSRF token to generated forms.
+* __Oil__: CSS in generated forms has been updated to the new Bootstrap version.
+* __Oil__: Generated Admin code now has support for Ormauth.
 * __Orm__: You can now create new EAV attributes by simply assigning a value to a new property (note: this disables Custom data for models with EAV support!).
 * __Orm__: You can now use `unset()` to delete an EAV attribute.
 * __Orm__: Several bugfixes in Model_Soft and Model_Temporal.
