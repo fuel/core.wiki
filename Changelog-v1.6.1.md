@@ -12,7 +12,7 @@ __Orm__: You can no longer use property assignment to create a custom property o
 
 ### Removed code (because it was deprecated in v1.5 or earlier)
 
-This is a hotfix release, that contains bugfixes only.
+__Orm__: calling `find()` with no parameters, or with a single parameter that is `null` will return `null` as a result. It will no longer throw an exception.
 
 ### Code deprecated in v1.6 (to be removed in the next release)
 
