@@ -10,13 +10,13 @@ t.b.d.
 
 __Orm__: You can no longer use property assignment to create a custom property on a model object if that model implements an EAV container. It will set an EAV value instead.
 
-### Removed code (because it was deprecated in v1.5 or earlier)
+### Removed code (because it was deprecated in v1.6 or earlier)
 
 __Orm__: calling `find()` with no parameters or with a single parameter that is `null` will return `null` as a result. It will no longer throw an exception.
 
-### Code deprecated in v1.6 (to be removed in the next release)
+### Code deprecated in v1.7 (to be removed in the next release)
 
-This is a hotfix release, that contains bugfixes only.
+t.b.d.
 
 ### Security related
 
