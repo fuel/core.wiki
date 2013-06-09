@@ -4,7 +4,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 ### Important fixes, changes, notes. Read them carefully.
 
-t.b.d.
+No changes.
 
 ### Backward compability notes
 
@@ -16,11 +16,11 @@ __Orm__: calling `find()` with no parameters or with a single parameter that is 
 
 ### Code deprecated in v1.7 (to be removed in the next release)
 
-t.b.d.
+No changes.
 
 ### Security related
 
-t.b.d.
+No changes.
 
 ### System changes
 
@@ -60,6 +60,7 @@ t.b.d.
 
 ### Packages
 
+* __Auth__: Now includes secure "remember_me" functionality.
 * __Auth__: Fixed typo in the Simpleauth migation file, causing a missing 'group' column
 * __Auth__: Ormauth's `create_user()` method now supports updating profile fields (which are mapped to EAV attributes) for compatibility with Simpleauth.
 * __Auth__: Now includes an [OpAuth](http://opauth.org/) interface to integrate OAuth authentication with Simpleauth or Ormauth.
