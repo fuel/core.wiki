@@ -38,18 +38,23 @@ t.b.d.
 * __Arr__: New `next_by_key()` method to fetch the next key or value from an array using the current key.
 * __Arr__: New `next_by_value()` method to fetch the next key or value from an array using the current value.
 * __Cache__: `delete_all` in the File driver now properly recurses all folders.
+* __Controller__: Now has a `response_status` property to set the HTTP status for automatically created responses.
 * __Controller_Rest__: Fixed using a controller method to determine the authentication status.
 * __Controller_Rest__: Fixed warning when the format passed in the URL is not a valid format.
 * __Crypt__: Now uses the file permissions defined in the file.php configuration file when generating the crypt configuration file.
 * __Format__: "to" methods now deal with a passed null value correctly.
 * __Html__: Now enforces HTML5 by default.
 * __Input__: New `headers` method allows you to fetch HTTP headers.
+* __Input__: New `allow_x_headers` configuration key controls if using X-headers are acceptable.
 * __Inflector__: Method `friendly_title()` now correctly deals with apostrophes by replacing them with a separator.
 * __Request_Curl__: Added support for the 'HEAD' method to the cURL driver.
 * __Response__: New `redirect_back()` method to redirect back to the previous page in your application.
 * __Session__: Now supports passing the session id as a string in get/post variables.
 * __Session__: Now supports passing the session id in the "Session-Id" HTTP header.
+* __Session__: Now allows you to disable creating a session cookie if you want to pass it manually.
 * __Session_Redis__ : Fixed recovering from expired sessions when using the Redis driver.
+* __Theme__: Now allows you to store module theme views inside the module folder.
+* __Theme__: New `partial_count` and `has_partials` methods.
 * __Upload__: Implemented missing save() argument behavior, for backward compatibility.
 * __Viewmodel__: New `get_view()` method returns the associated View object.
 
@@ -62,7 +67,7 @@ t.b.d.
 * __Email__: Support added for pipelining, sending multiple emails out over a single connection. Currently only supported by the SMTP driver.
 * __Oil__: Command processor updated to work from Windows' powershell.
 * __Oil__: The `refine()` method of the Command processor now accepts arguments so you can call it from code with the same arguments as from the commandline.
-* __Oil__: new "--csrf" switch adds the CSRF token to generated forms.
+* __Oil__: New "--csrf" switch adds the CSRF token to generated forms.
 * __Oil__: CSS in generated forms has been updated to the new Bootstrap version.
 * __Oil__: Generated Admin code now has support for Ormauth.
 * __Orm__: You can now create new EAV attributes by simply assigning a value to a new property (note: this disables Custom data for models with EAV support!).
@@ -71,6 +76,7 @@ t.b.d.
 * __Orm__: New "Nestedset" Model to work with nested sets (hierarchical structures).
 * __Orm__: No longer signals an insert failure if you don't use auto-increment PK's.
 * __Orm__: Observer_Slug now works correctly with Model_Temporal.
-* __Orm__: added `count()`, `min()` and `max()` support to Model_Soft and Model_Temporal.
+* __Orm__: Added `count()`, `min()` and `max()` support to Model_Soft and Model_Temporal.
+* __Orm__: Complex `find_this_and_that_or_other()` calls now work correctly. 
 * __Parser__: You can now call `Markdown::parse()` from within a Twig template.
 * __Parser__: You can now call `Session::get_flash()` and `Session::set_flash()` from within a Twig template.
