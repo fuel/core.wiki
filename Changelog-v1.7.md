@@ -24,11 +24,24 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 
 ### System changes
 
-tbd
+* Composer now runs an "oil refine install" when you run the installation.
+* A web.config file is now included to support rewriting for those using PHP/IIS on Windows.
+* Twitter Bootstrap has been upgraded to 3.0. Check for dependencies with your current code if you upgrade, oil will now generates 3.0 compliant view files.
+* FuelPHP\Upload has been switched to version 2.0. If you upgrade, don't forget to change your composer.json.
+* Exception handling in the index.php now resets the main Request, to avoid subsequent Requests to be seen as HMVC calls.
+* index.php now only updates the output with profiling data if the placeholders are present in the output. 
 
 ### Specific classes
 
-tbd
+* __Date__ has a new emulation function for strptime(), for better Windows support.
+* __Migrate__ now prints a warning if one or more migration steps were skipped.
+* __Mongo_Db__ now uses the MongoClient class, instead of the deprecated Mongo class.
+* __Request__ now writes the request type to the log, together with the requested URI.
+* __Request__ now checks if all required action arguments are present, and throws HttpNotFoundException if not.
+* __Cache_Storage_Memcached__ now creates and reuses a single connection to the Memcached server.
+* __Cache_Storage_Redis__ now creates and reuses a single connection to the Redis server.
+* __Viewmodel::forge()__ now allows you to pass a custom view name or View object.
+* new __Theme::viewmodel()__ method allows you to create theme aware Viewmodel objects.
 
 ### Packages
 
