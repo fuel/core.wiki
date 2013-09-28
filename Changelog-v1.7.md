@@ -93,3 +93,12 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 * __Oil__: Scaffolding and Admin scaffolding now generate Bootstrap v3 compliant view files.
 * __Oil__: new `package` command generates a skeleton for a new package.
 * __Oil__: you can now use dashes and underscore in generate field options (p.e. enum values).
+* __Orm__: __Observer_Typing__ now creates an empty array when calling unserialize() on a NULL column value.
+* __Orm__: `get_one()` now uses `rows_limit(1)` when fetching an object with related objects.
+* __Orm__: new `Model_Soft::purge()` method allows bypassing the soft-delete functionality and delete an object permanently.
+* __Orm__: `Model::to_object()` can now be called with the same arguments as `to_array()`.
+* __Orm__: `group_by()` Query method now supports relation name prefixes for column names.
+* __Orm__: you can now pass additional conditions to a lazy get() of a related object.
+* __Orm__: __Model_Soft__ now has support for `count()`, `min()` and `max()`.
+* __Orm__: `min()` and `max()` results are __no longer__ cast to int, so they can be used on date columns.
+* __Orm__: `Model::to_array()` has better object tracking to prevent recursion.
