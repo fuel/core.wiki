@@ -12,6 +12,8 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * PHP E_ERROR's are now reported as "Fatal error".
 * Profiler data will no longer be added to the output if the request is an ajax call.
 * The finder now checked for "?:\" to detect a Windows path, so that one-letter module names can be used in finder filenames.
+* Lots of bugfixes in the __Auth__ package, especially in relation to OpAuth and the Ormauth drivers.
+* Lots of bugfixed in the __Orm__package, especially related to Model_Soft and Model_Nestedset.
 
 ### Backward compability notes
 
@@ -85,6 +87,7 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 
 ### Packages
 
+* __Auth__: Opauth driver now has a config switch to allow auto registration after OAuth login.
 * __Oil__: There is now support for the `_init()` static method for tasks.
 * __Oil__: `test` now has (expiremental) support for __phpunit.phar__.
 * __Oil__: Scaffolding menu links are now rendered as buttons.
