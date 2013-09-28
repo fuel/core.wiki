@@ -13,7 +13,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * Profiler data will no longer be added to the output if the request is an ajax call.
 * The finder now checked for "?:\" to detect a Windows path, so that one-letter module names can be used in finder filenames.
 * Lots of bugfixes in the __Auth__ package, especially in relation to OpAuth and the Ormauth drivers.
-* Lots of bugfixed in the __Orm__ package, especially related to Model_Soft and Model_Nestedset.
+* Lots of bugfixes in the __Orm__ package, especially related to Model_Soft and Model_Nestedset.
 
 ### Backward compability notes
 
@@ -24,10 +24,6 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 ### Removed code (because it was deprecated in v1.6 or earlier)
 
 * The __Event::shutdown()__ method has been removed. This is replaced by two events, 'shutdown' which can be used by applications to run code after the script has finished, and 'fuel-shutdown', which runs after the application shutdown events, will close any open session, and runs the framework cleanup.
-
-### Code deprecated in v1.7 (to be removed in the next release)
-
-tbd
 
 ### Security related
 
@@ -88,20 +84,23 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 ### Packages
 
 * __Auth__: Opauth driver now has a config switch to allow auto registration after OAuth login.
+* __Email__: Added support for images in base64 encoding.
+* __Email__: Fixed additional blank line in the mail header causing some mailservers to barf...
+* __Email__: New getter methods `get_from()`, `get_to()`, `get_cc()`, `get_bcc()`, `get_subject()`, `get_body()` and `get_reply_to()`.
 * __Oil__: There is now support for the `_init()` static method for tasks.
 * __Oil__: `test` now has (expiremental) support for __phpunit.phar__.
 * __Oil__: Scaffolding menu links are now rendered as buttons.
 * __Oil__: Running `create` inside a valid FuelPHP installation now displays an error message.
 * __Oil__: Generating a migration without the correct arguments now fails with an error message.
 * __Oil__: Scaffolding and Admin scaffolding now generate Bootstrap v3 compliant view files.
-* __Oil__: new `package` command generates a skeleton for a new package.
-* __Oil__: you can now use dashes and underscore in generate field options (p.e. enum values).
+* __Oil__: New `package` command generates a skeleton for a new package.
+* __Oil__: You can now use dashes and underscore in generate field options (p.e. enum values).
 * __Orm__: __Observer_Typing__ now creates an empty array when calling unserialize() on a NULL column value.
 * __Orm__: `get_one()` now uses `rows_limit(1)` when fetching an object with related objects.
-* __Orm__: new `Model_Soft::purge()` method allows bypassing the soft-delete functionality and delete an object permanently.
+* __Orm__: New `Model_Soft::purge()` method allows bypassing the soft-delete functionality and delete an object permanently.
 * __Orm__: `Model::to_object()` can now be called with the same arguments as `to_array()`.
 * __Orm__: `group_by()` Query method now supports relation name prefixes for column names.
-* __Orm__: you can now pass additional conditions to a lazy get() of a related object.
+* __Orm__: You can now pass additional conditions to a lazy get() of a related object.
 * __Orm__: __Model_Soft__ now has support for `count()`, `min()` and `max()`.
 * __Orm__: `min()` and `max()` results are __no longer__ cast to int, so they can be used on date columns.
 * __Orm__: `Model::to_array()` has better object tracking to prevent recursion.
