@@ -4,7 +4,11 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 ### Important fixes, changes, notes. Read them carefully.
 
-No changes.
+* A fix has been added to deal with PHP bugs #42098/#54054, which cause an SPL autoloader to malfunction when trying to autoload from an exception handler. This will fix erradic "class not found" messages when processing exceptions.
+* __File::close_file()__ was broken when using locking. This has been fixed.
+* __Date::test_format()__ no longer resets the current timezone to UTC.
+* Output buffering is now disabled with in CLI mode. This allows you to get messages from your tasks in realtime, not only after the script has ended.
+* A bug in all session drivers (except cookie) that caused the session timestamp not to be updated has been fixed. The session will now not expire as long as there is activity.
 
 ### Backward compability notes
 
@@ -31,20 +35,28 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 * Exception handling in the index.php now resets the main Request, to avoid subsequent Requests to be seen as HMVC calls.
 * index.php now only updates the output with profiling data if the placeholders are present in the output. 
 * All code using preg_replace() with the \e modifier has been rewritten to be compliant with PHP 5.5+.
+* Reverse routing now works with regex routes.
 
 ### Specific classes
 
+* __Asset__ methods `css()` and `js()` now allow inline code to be passed as a string.
 * __Cache_Storage_Memcached__ now creates and reuses a single connection to the Memcached server.
 * __Cache_Storage_Memcached__ now supports a relative expiration time, like the native PHP functions.
 * __Cache_Storage_Redis__ now creates and reuses a single connection to the Redis server.
 * __Date__ has a new emulation function for strptime(), for better Windows support.
+* __DB__ where() method now has support for DB::expr().
+* __File_Handler_File__ now has a new method `get_path()` to retrieve the file's path.
 * new __Form::csrf()__ method to add a hidden field to your form with the CSRF token.
 * __Fuel__ has improved base_url detection, to work better with installations inside the document root.
+* new __Image__ `extension()` method to retrieve the extension of the loaded image.
+* __Input__ now supports the HTTP method PATCH.
+* __Log__ now tells you why it couldn't open or write to the logfile.
 * __Migrate__ now prints a warning if one or more migration steps were skipped.
 * __Mongo_Db__ now uses the MongoClient class, instead of the deprecated Mongo class.
 * __Pagination__ now casts all numeric values to int after calculation.
 * __Request__ now writes the request type to the log, together with the requested URI.
 * __Request__ now checks if all required action arguments are present, and throws HttpNotFoundException if not.
+* __Response__ now has an updated HTTP status code list (including the famous 418!).
 * __Security::check_token()__ now uses Input::param() to fetch the token. This allows HTTP methods other then POST to be secured with a token.
 * new __Str::random()__ feature to generate UUID v4 strings.
 * __Validation::valid_date()__ will now ensure the date value format is valid.
