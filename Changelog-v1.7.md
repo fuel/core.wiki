@@ -9,14 +9,18 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * __Date::test_format()__ no longer resets the current timezone to UTC.
 * Output buffering is now disabled with in CLI mode. This allows you to get messages from your tasks in realtime, not only after the script has ended.
 * A bug in all session drivers (except cookie) that caused the session timestamp not to be updated has been fixed. The session will now not expire as long as there is activity.
+* PHP E_ERROR's are now reported as "Fatal error".
+* Profiler data will no longer be added to the output if the request is an ajax call.
 
 ### Backward compability notes
 
 * The CSV configuration for the Format class has been split into a separate config for imports and exports. Also, the default escape character has been changed from a backslash to a double quote, to be more standards compliant. If your application relies on the backslash, make sure to create a custom format config after you have upgraded.
+* The __Redis__ class has been renamed to __Redis_Db__, to avoid collisions with the __Redis__ PECL class, which seems to be installed by default on a lot of systems. If the PECL extension is not found, __Redis_Db__ will be aliased to __Redis__, to make sure existing doesn't break. If you use the __Redis__ class, it is advised that you change it to __Redis_Db__.
+* __Cookie::set()__ now returns `false` when called in CLI mode.
 
 ### Removed code (because it was deprecated in v1.6 or earlier)
 
-tbd
+* The __Event::shutdown()__ method has been removed. This is replaced by two events, 'shutdown' which can be used by applications to run code after the script has finished, and 'fuel-shutdown', which runs after the application shutdown events, will close any open session, and runs the framework cleanup.
 
 ### Code deprecated in v1.7 (to be removed in the next release)
 
@@ -47,6 +51,7 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 * __DB__ where() method now has support for DB::expr().
 * __File_Handler_File__ now has a new method `get_path()` to retrieve the file's path.
 * new __Form::csrf()__ method to add a hidden field to your form with the CSRF token.
+* __Form::select()__ now allows you to pass a default value via the attributes array.
 * __Fuel__ has improved base_url detection, to work better with installations inside the document root.
 * new __Image__ `extension()` method to retrieve the extension of the loaded image.
 * __Input__ now supports the HTTP method PATCH.
@@ -54,6 +59,9 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 * __Migrate__ now prints a warning if one or more migration steps were skipped.
 * __Mongo_Db__ now uses the MongoClient class, instead of the deprecated Mongo class.
 * __Pagination__ now casts all numeric values to int after calculation.
+* __Pagination__ now has a `__toString()` method to render when the object is cast to string.
+* __Pagination__ render methods now correctly use the configured default values when called without arguments.
+* new __Redis__Db__ method `psubscribe()` allows you to listen and define a callback for every response.
 * __Request__ now writes the request type to the log, together with the requested URI.
 * __Request__ now checks if all required action arguments are present, and throws HttpNotFoundException if not.
 * __Response__ now has an updated HTTP status code list (including the famous 418!).
@@ -62,6 +70,8 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 * __Validation::valid_date()__ will now ensure the date value format is valid.
 * __Viewmodel::forge()__ now allows you to pass a custom view name or View object.
 * new __Theme::viewmodel()__ method allows you to create theme aware Viewmodel objects.
+* __Upload__ init method has been modified to make sure uploaded files are not processed twice.
+* new __Uri::build_query_string()__ method to generate a query string from a list of arrays or strings.
 
 ### Packages
 
