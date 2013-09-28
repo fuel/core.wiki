@@ -46,6 +46,7 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 
 * New __Arr::merge_assoc()__ method as alternative to array_merge_recursive(), which does not alter numeric keys, and does not merge mixed values (see docs).
 * New __Arr::reindex()__ method to recursively reindex an indexed array, or the numeric keys in an assoc array.
+* New __Arr::subset()__ method returns a subset of an array based on a list of keys.
 * __Asset__ methods `css()` and `js()` now allow inline code to be passed as a string.
 * __Cache_Storage_Memcached__ now creates and reuses a single connection to the Memcached server.
 * __Cache_Storage_Memcached__ now supports a relative expiration time, like the native PHP functions.
