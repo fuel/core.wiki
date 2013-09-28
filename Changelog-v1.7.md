@@ -85,4 +85,11 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 
 ### Packages
 
-tbd
+* __Oil__: There is now support for the `_init()` static method for tasks.
+* __Oil__: `test` now has (expiremental) support for __phpunit.phar__.
+* __Oil__: Scaffolding menu links are now rendered as buttons.
+* __Oil__: Running `create` inside a valid FuelPHP installation now displays an error message.
+* __Oil__: Generating a migration without the correct arguments now fails with an error message.
+* __Oil__: Scaffolding and Admin scaffolding now generate Bootstrap v3 compliant view files.
+* __Oil__: new `package` command generates a skeleton for a new package.
+* __Oil__: you can now use dashes and underscore in generate field options (p.e. enum values).
