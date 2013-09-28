@@ -13,7 +13,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * Profiler data will no longer be added to the output if the request is an ajax call.
 * The finder now checked for "?:\" to detect a Windows path, so that one-letter module names can be used in finder filenames.
 * Lots of bugfixes in the __Auth__ package, especially in relation to OpAuth and the Ormauth drivers.
-* Lots of bugfixed in the __Orm__package, especially related to Model_Soft and Model_Nestedset.
+* Lots of bugfixed in the __Orm__ package, especially related to Model_Soft and Model_Nestedset.
 
 ### Backward compability notes
 
