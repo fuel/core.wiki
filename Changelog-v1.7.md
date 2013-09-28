@@ -11,6 +11,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * A bug in all session drivers (except cookie) that caused the session timestamp not to be updated has been fixed. The session will now not expire as long as there is activity.
 * PHP E_ERROR's are now reported as "Fatal error".
 * Profiler data will no longer be added to the output if the request is an ajax call.
+* The finder now checked for "?:\" to detect a Windows path, so that one-letter module names can be used in finder filenames.
 
 ### Backward compability notes
 
@@ -43,17 +44,20 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 
 ### Specific classes
 
+* New __Arr::merge_assoc()__ method as alternative to array_merge_recursive(), which does not alter numeric keys, and does not merge mixed values (see docs).
 * __Asset__ methods `css()` and `js()` now allow inline code to be passed as a string.
 * __Cache_Storage_Memcached__ now creates and reuses a single connection to the Memcached server.
 * __Cache_Storage_Memcached__ now supports a relative expiration time, like the native PHP functions.
 * __Cache_Storage_Redis__ now creates and reuses a single connection to the Redis server.
 * __Date__ has a new emulation function for strptime(), for better Windows support.
 * __DB__ where() method now has support for DB::expr().
+* __DB__ configuration now has support for speciying the collating sequence.
+* You can now create nameless __Fieldset__ objects.
 * __File_Handler_File__ now has a new method `get_path()` to retrieve the file's path.
-* new __Form::csrf()__ method to add a hidden field to your form with the CSRF token.
+* New __Form::csrf()__ method to add a hidden field to your form with the CSRF token.
 * __Form::select()__ now allows you to pass a default value via the attributes array.
 * __Fuel__ has improved base_url detection, to work better with installations inside the document root.
-* new __Image__ `extension()` method to retrieve the extension of the loaded image.
+* New __Image__ `extension()` method to retrieve the extension of the loaded image.
 * __Input__ now supports the HTTP method PATCH.
 * __Log__ now tells you why it couldn't open or write to the logfile.
 * __Migrate__ now prints a warning if one or more migration steps were skipped.
@@ -61,17 +65,19 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 * __Pagination__ now casts all numeric values to int after calculation.
 * __Pagination__ now has a `__toString()` method to render when the object is cast to string.
 * __Pagination__ render methods now correctly use the configured default values when called without arguments.
-* new __Redis__Db__ method `psubscribe()` allows you to listen and define a callback for every response.
+* New config section for __Pagination__ to support Bootstrap v3.
+* New __Redis__Db__ method `psubscribe()` allows you to listen and define a callback for every response.
 * __Request__ now writes the request type to the log, together with the requested URI.
 * __Request__ now checks if all required action arguments are present, and throws HttpNotFoundException if not.
 * __Response__ now has an updated HTTP status code list (including the famous 418!).
+* The use of wildcards in a URI for __Response::redirect()__ is now configurable.
 * __Security::check_token()__ now uses Input::param() to fetch the token. This allows HTTP methods other then POST to be secured with a token.
-* new __Str::random()__ feature to generate UUID v4 strings.
+* New __Str::random()__ feature to generate UUID v4 strings.
 * __Validation::valid_date()__ will now ensure the date value format is valid.
 * __Viewmodel::forge()__ now allows you to pass a custom view name or View object.
-* new __Theme::viewmodel()__ method allows you to create theme aware Viewmodel objects.
+* New __Theme::viewmodel()__ method allows you to create theme aware Viewmodel objects.
 * __Upload__ init method has been modified to make sure uploaded files are not processed twice.
-* new __Uri::build_query_string()__ method to generate a query string from a list of arrays or strings.
+* New __Uri::build_query_string()__ method to generate a query string from a list of arrays or strings.
 
 ### Packages
 
