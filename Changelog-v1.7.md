@@ -45,6 +45,7 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 ### Specific classes
 
 * New __Arr::merge_assoc()__ method as alternative to array_merge_recursive(), which does not alter numeric keys, and does not merge mixed values (see docs).
+* New __Arr::reindex()__ method to recursively reindex an indexed array, or the numeric keys in an assoc array.
 * __Asset__ methods `css()` and `js()` now allow inline code to be passed as a string.
 * __Cache_Storage_Memcached__ now creates and reuses a single connection to the Memcached server.
 * __Cache_Storage_Memcached__ now supports a relative expiration time, like the native PHP functions.
@@ -52,6 +53,7 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 * __Date__ has a new emulation function for strptime(), for better Windows support.
 * __DB__ where() method now has support for DB::expr().
 * __DB__ configuration now has support for speciying the collating sequence.
+* New `has_connection()` method for __DB::instance()__ to check if a valid DB connection is present.
 * You can now create nameless __Fieldset__ objects.
 * __File_Handler_File__ now has a new method `get_path()` to retrieve the file's path.
 * New __Form::csrf()__ method to add a hidden field to your form with the CSRF token.
@@ -65,6 +67,7 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 * __Pagination__ now casts all numeric values to int after calculation.
 * __Pagination__ now has a `__toString()` method to render when the object is cast to string.
 * __Pagination__ render methods now correctly use the configured default values when called without arguments.
+* __Pagination::render()__ now has the option to return the raw pagination data array instead of the rendered HTML.
 * New config section for __Pagination__ to support Bootstrap v3.
 * New __Redis__Db__ method `psubscribe()` allows you to listen and define a callback for every response.
 * __Request__ now writes the request type to the log, together with the requested URI.
