@@ -11,7 +11,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * A bug in all session drivers (except cookie) that caused the session timestamp not to be updated has been fixed. The session will now not expire as long as there is activity.
 * PHP E_ERROR's are now reported as "Fatal error".
 * Profiler data will no longer be added to the output if the request is an ajax call.
-* The finder now checked for "?:\" to detect a Windows path, so that one-letter module names can be used in finder filenames.
+* The finder now checks for "?:\" to detect a Windows path, so that one-letter module names can be used in finder filenames ("?:filename").
 * Lots of bugfixes in the __Auth__ package, especially in relation to OpAuth and the Ormauth drivers.
 * Lots of bugfixes in the __Orm__ package, especially related to Model_Soft and Model_Nestedset.
 
