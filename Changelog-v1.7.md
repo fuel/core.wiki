@@ -12,6 +12,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * PHP E_ERROR's are now reported as "Fatal error".
 * Profiler data will no longer be added to the output if the request is an ajax call.
 * The finder now checks for "?:\" to detect a Windows path, so that one-letter module names can be used in finder filenames ("?:filename").
+* Where relevant calls to `file_exists()` have been changed to `is_file()` for performance reasons.
 * Lots of bugfixes in the __Auth__ package, especially in relation to OpAuth and the Ormauth drivers.
 * Lots of bugfixes in the __Orm__ package, especially related to Model_Soft and Model_Nestedset.
 
