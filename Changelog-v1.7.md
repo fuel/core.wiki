@@ -50,6 +50,7 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 * __Cache_Storage_Memcached__ now supports a relative expiration time, like the native PHP functions.
 * __Cache_Storage_Redis__ now creates and reuses a single connection to the Redis server.
 * __Date__ has a new emulation function for strptime(), for better Windows support.
+* __DB__ now supports master/slave configurations, completely transparent for the application.
 * __DB__ where() method now has support for DB::expr().
 * __DB__ configuration now has support for speciying the collating sequence.
 * New `has_connection()` method for __DB::instance()__ to check if a valid DB connection is present.
