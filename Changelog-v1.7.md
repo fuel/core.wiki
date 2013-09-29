@@ -99,6 +99,7 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 * __Oil__: Scaffolding and Admin scaffolding now generate Bootstrap v3 compliant view files.
 * __Oil__: New `package` command generates a skeleton for a new package.
 * __Oil__: You can now use dashes and underscore in generate field options (p.e. enum values).
+* __Oil__: All commands now have a help screen.
 * __Orm__: __Observer_Typing__ now creates an empty array when calling unserialize() on a NULL column value.
 * __Orm__: `get_one()` now uses `rows_limit(1)` when fetching an object with related objects.
 * __Orm__: New `Model_Soft::purge()` method allows bypassing the soft-delete functionality and delete an object permanently.
