@@ -59,6 +59,7 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 * __File_Handler_File__ now has a new method `get_path()` to retrieve the file's path.
 * New __Form::csrf()__ method to add a hidden field to your form with the CSRF token.
 * __Form::select()__ now allows you to pass a default value via the attributes array.
+* __Form::to_xml()__ now has a configuration option to escape data using CDATA instead of converting to HTML entities.
 * __Fuel__ has improved base_url detection, to work better with installations inside the document root.
 * New __Image__ `extension()` method to retrieve the extension of the loaded image.
 * __Input__ now supports the HTTP method PATCH.
