@@ -112,3 +112,4 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 * __Orm__: __Model_Soft__ now has support for `count()`, `min()` and `max()`.
 * __Orm__: `min()` and `max()` results are __no longer__ cast to int, so they can be used on date columns.
 * __Orm__: `Model::to_array()` has better object tracking to prevent recursion.
+* __Orm__: `from_array()` now has support for the EAV extension. Importing non-model properties will now create EAV records instead of custom data if the model has an EAV container configured.
