@@ -16,7 +16,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * Lots of bugfixes in the __Auth__ package, especially in relation to OpAuth and the Ormauth drivers.
 * Lots of bugfixes in the __Orm__ package, especially related to Model_Soft and Model_Nestedset.
 
-### Backward compability notes
+### Backward compatibility notes
 
 * The CSV configuration for the Format class has been split into a separate config for imports and exports. Also, the default escape character has been changed from a backslash to a double quote, to be more standards compliant. If your application relies on the backslash, make sure to create a custom format config after you have upgraded.
 * The __Redis__ class has been renamed to __Redis_Db__, to avoid collisions with the __Redis__ PECL class, which seems to be installed by default on a lot of systems. If the PECL extension is not found, __Redis_Db__ will be aliased to __Redis__, to make sure existing doesn't break. If you use the __Redis__ class, it is advised that you change it to __Redis_Db__.
