@@ -7,19 +7,20 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 * A fix has been added to deal with PHP bugs #42098/#54054, which cause an SPL autoloader to malfunction when trying to autoload from an exception handler. This will fix erradic "class not found" messages when processing exceptions.
 * __File::close_file()__ was broken when using locking. This has been fixed.
 * __Date::test_format()__ no longer resets the current timezone to UTC.
-* Output buffering is now disabled with in CLI mode. This allows you to get messages from your tasks in realtime, not only after the script has ended.
-* A bug in all session drivers (except cookie) that caused the session timestamp not to be updated has been fixed. The session will now not expire as long as there is activity.
+* Output buffering is now disabled when in CLI mode. This allows you to get messages from your tasks in realtime, instead of having to wait until the task has finished.
+* A bug in all session drivers (except cookie) that caused the session timestamp not to be updated has been fixed. The session will now not expire as long as there is activity within the expiration timeout.
 * PHP E_ERROR's are now reported as "Fatal error".
 * Profiler data will no longer be added to the output if the request is an ajax call.
 * The finder now checks for "?:\" to detect a Windows path, so that one-letter module names can be used in finder filenames ("?:filename").
 * Where relevant calls to `file_exists()` have been changed to `is_file()` for performance reasons.
+* Where relevant calls to `call_user_func_array()` have been changed to `call_fuel_func_array()`, our internal equivalent which is about 30% faster.
 * Lots of bugfixes in the __Auth__ package, especially in relation to OpAuth and the Ormauth drivers.
 * Lots of bugfixes in the __Orm__ package, especially related to Model_Soft and Model_Nestedset.
 
 ### Backward compatibility notes
 
 * The CSV configuration for the Format class has been split into a separate config for imports and exports. Also, the default escape character has been changed from a backslash to a double quote, to be more standards compliant. If your application relies on the backslash, make sure to create a custom format config after you have upgraded.
-* The __Redis__ class has been renamed to __Redis_Db__, to avoid collisions with the __Redis__ PECL class, which seems to be installed by default on a lot of systems. If the PECL extension is not found, __Redis_Db__ will be aliased to __Redis__, to make sure existing doesn't break. If you use the __Redis__ class, it is advised that you change it to __Redis_Db__.
+* The __Redis__ class has been renamed to __Redis_Db__, to avoid collisions with the __Redis__ PECL class, which seems to be installed by default on a lot of systems. If the PECL extension is not found, __Redis_Db__ will be aliased to __Redis__, to make sure existing applications that use the __Redis__ class don't break. If you use the __Redis__ class, it is advised that you change it to __Redis_Db__.
 * __Cookie::set()__ now returns `false` when called in CLI mode.
 
 ### Removed code (because it was deprecated in v1.6 or earlier)
@@ -32,8 +33,8 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 
 ### System changes
 
-* Composer now runs an "oil refine install" when you run the installation.
-* A web.config file is now included to support rewriting for those using PHP/IIS on Windows.
+* Composer now runs "oil refine install" when you run the initial installation.
+* A `web.config` file is now included to support rewriting for those using PHP/IIS on Windows.
 * Twitter Bootstrap has been upgraded to 3.0. Check for dependencies with your current code if you upgrade, oil will now generates 3.0 compliant view files.
 * FuelPHP\Upload has been switched to version 2.0. If you upgrade, don't forget to change your composer.json and run `php composer.phar update`.
 * Exception handling in the index.php now resets the main Request, to avoid subsequent Requests to be seen as HMVC calls.
