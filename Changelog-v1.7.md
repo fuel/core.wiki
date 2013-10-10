@@ -65,6 +65,7 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 * __Fuel__ has improved base_url detection, to work better with installations inside the document root.
 * New __Image__ `extension()` method to retrieve the extension of the loaded image.
 * __Input__ now supports the HTTP method PATCH.
+* __Lang__ now has a driver to store language data in a database table.
 * __Log__ now tells you why it couldn't open or write to the logfile.
 * __Migrate__ now prints a warning if one or more migration steps were skipped.
 * __Mongo_Db__ now uses the MongoClient class, instead of the deprecated Mongo class.
