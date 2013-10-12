@@ -36,7 +36,7 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 * Composer now runs "oil refine install" when you run the initial installation.
 * A `web.config` file is now included to support rewriting for those using PHP/IIS on Windows.
 * Twitter Bootstrap has been upgraded to 3.0. Check for dependencies with your current code if you upgrade, oil will now generates 3.0 compliant view files.
-* FuelPHP\Upload has been switched to version 2.0. If you upgrade, don't forget to change your composer.json and run `php composer.phar update`.
+* FuelPHP\Upload has been switched to version 2.0.1. If you upgrade, don't forget to change your composer.json and run `php composer.phar update`.
 * Exception handling in the index.php now resets the main Request, to avoid subsequent Requests to be seen as HMVC calls.
 * index.php now only updates the output with profiling data if the placeholders are present in the output. 
 * All code using preg_replace() with the \e modifier has been rewritten to be compliant with PHP 5.5+.
