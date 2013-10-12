@@ -74,7 +74,7 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 * __Pagination__ render methods now correctly use the configured default values when called without arguments.
 * __Pagination::render()__ now has the option to return the raw pagination data array instead of the rendered HTML.
 * New config section for __Pagination__ to support Bootstrap v3.
-* New __Redis__Db__ method `psubscribe()` allows you to listen and define a callback for every response.
+* New __Redis_Db__ method `psubscribe()` allows you to listen and define a callback for every response.
 * __Request__ now writes the request type to the log, together with the requested URI.
 * __Request__ now checks if all required action arguments are present, and throws HttpNotFoundException if not.
 * __Response__ now has an updated HTTP status code list (including the famous 418!).
