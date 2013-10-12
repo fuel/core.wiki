@@ -83,6 +83,8 @@ There were two security advisories issued for 1.6.1, which also impact all previ
 * New options parameter for __Security::xss_clean()__ to pass custom configuration to htmLawed.
 * __Security::check_token()__ now uses Input::param() to fetch the token. This allows HTTP methods other then POST to be secured with a token.
 * New __Str::random()__ feature to generate UUID v4 strings.
+* __Uri::segment_replace()__ now allows you to force the URL scheme to HTTP or HTTPS.
+* New __Uri::update_query_string()__ method allows you to add query string data to an existing URL.
 * __Validation::valid_date()__ will now ensure the date value format is valid.
 * New __Validation::get_error_message()__ to retrieve all or individual error message from validation error objects. This saves you having to loop over the objects in your code to get the messages out.
 * __Validation::valid_string()__ now has support for "brackets" and "braces".
