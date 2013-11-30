@@ -56,5 +56,10 @@ ORM and Model_Crud models now implement the sanitization interface by default, a
 
 ### Packages
 
-* __Email__: a background color (#aabbcc) in an img tag is no longer seen as an attachment.
+* __Email__: A background color (#aabbcc) in an img tag is no longer seen as an attachment.
 * __Parser__: `auth_has_access` has been added as a Twig function.
+* __Oil__: Improved error reporting when it is unable to parse the given field definition.
+* __Oil__: When running a module task, the module path is now added at the front of the finder path list.
+* __Oil__: Duplicate migration filename detection has been fixed.
+* __Oil__: Refine will no longer dump the callstack when an exception occurs in production mode.
+* __Oil__: Generating a drop table migration has been fixed.
