@@ -57,3 +57,4 @@ ORM and Model_Crud models now implement the sanitization interface by default, a
 ### Packages
 
 * __Email__: a background color (#aabbcc) in an img tag is no longer seen as an attachment.
+* __Parser__: `auth_has_access` has been added as a Twig function.
