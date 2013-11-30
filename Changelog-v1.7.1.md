@@ -51,6 +51,7 @@ ORM and Model_Crud models now implement the sanitization interface by default, a
 * __Lang__: When multiple languages are defined, the files are now loaded in the correct order.
 * __Migrate__: Now displays the correct migration version when migrating down.
 * __Migrate__: Now checks for existence of packages and modules before attempting to migrate them.
+* __Model_Crud__: Now implements lazy sanitation when an object is passed to a View.
 * __Theme__: You can now call `render()` more than once.
 * __Uri__: When $_GET is reassembled, it will now be security cleaned.
 
@@ -63,3 +64,8 @@ ORM and Model_Crud models now implement the sanitization interface by default, a
 * __Oil__: Duplicate migration filename detection has been fixed.
 * __Oil__: Refine will no longer dump the callstack when an exception occurs in production mode.
 * __Oil__: Generating a drop table migration has been fixed.
+* __Orm__: Models now implement lazy sanitation when an object is passed to a View.
+* __Orm__: Missing config for Temporal models has been fixed.
+* __Orm__: Model_Temporal `find_revision()` no longer throws an exception when no revision could be found.
+* __Orm__: The `UpdatedAt` observer now has the option to mark the object as updated if a related object was changed.
+* __Orm__: The `Slug` observer now has the option to define a custom separator.
