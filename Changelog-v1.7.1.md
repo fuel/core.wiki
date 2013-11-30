@@ -56,4 +56,4 @@ ORM and Model_Crud models now implement the sanitization interface by default, a
 
 ### Packages
 
-t.b.d.
+* __Email__: a background color (#aabbcc) in an img tag is no longer seen as an attachment.
