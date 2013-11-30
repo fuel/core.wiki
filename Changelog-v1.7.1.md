@@ -9,15 +9,15 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 ### Backward compatibility notes
 
-t.b.d.
+None.
 
-### Removed code (because it was deprecated in v1.6 or earlier)
+### Removed code (because it was deprecated in v1.7 or earlier)
 
-t.b.d.
+None.
 
 ### Security related
 
-t.b.d.
+There were one security advisory issued for 1.7, which also impact all previous versions (see http://fuelphp.com/security-advisories). These issues are addressed in 1.7.1, it is strongly advised that you upgrade as soon as possible.
 
 ### System changes
 
@@ -57,6 +57,8 @@ ORM and Model_Crud models now implement the sanitization interface by default, a
 
 ### Packages
 
+* __Auth__: Problems with direct updates of permission join tables (PK=FK) have been fixed.
+* __Auth__: The `multiple-logins` config setting is now ignored unless there actually are multiple login drivers.
 * __Email__: A background color (#aabbcc) in an img tag is no longer seen as an attachment.
 * __Parser__: `auth_has_access` has been added as a Twig function.
 * __Oil__: Improved error reporting when it is unable to parse the given field definition.
