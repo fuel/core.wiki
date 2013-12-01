@@ -24,7 +24,7 @@ t.b.d.
 
 ### Specific classes
 
-* __Cache_Storage_Redis__ support for non-default Redis DB configs has been fixed.
+* __Controller_Hybrid__: calling a REST method from a browser now returns the correct result.
 
 ### Packages
 
