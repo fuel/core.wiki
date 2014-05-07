@@ -8,7 +8,7 @@ None.
 
 ### Backward compatibility notes
 
-None.
+As a result of the security issue mentioned below, the auto-format of the response in the `Request_Curl` class is now disabled by default, as it is possible for a malicious site to construct a response of a specific reponse type that can lead to code execution. This means that if you use `Request_Curl`, you have to either enable this manually in your code (**ONLY** if you absolutely trust the site you connect to!), or add code to validate the response before you process it.
 
 ### Removed code (because it was deprecated in v1.7.1 or earlier)
 
