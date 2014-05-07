@@ -20,11 +20,29 @@ There was one security advisory issued for 1.7.1, which also impact all previous
 
 ### System changes
 
-None.
+* A possible XSS vulnerabity in the Profiler output has been fixed.
+* When using multiple DB connections, the profiler now shows the connection used for the query.
+* The internal Markdown class has been removed, and replaced by the Composer library.
+* Some methods were still defined as `private`. This has been changed to `protected` to allow extension.
+* Fully namespaced controllers are now supported. Now you can use class names like Controller\Foo\Bar, Controller_Foo_Bar, or Controller\Foo_Bar.
 
 ### Specific classes
 
-None.
+* __Controller_Hybrid__: Now correctly handles returned array responses.
+* __Model_Crud__: Can now correctly handle properties with a `null` value.
+* __Session__: `set_flash()` now correctly resets the state when setting an existing expired flash value.
+* __Session__: Deleting a session cookie now takes the configured path and domain into account.
+* __Format__: CSV conversion methods now have separate config for import and export of CSV data.
+* __Controller_Rest__: When no data is returned, "204 NO CONTENT" status is set.
+* __Controller_Rest__: Better support for Digest authentication.
+* __DButil__: Default values are now correctly quoted, instead of escaped.
+* __DButil__: Make sure the `COMMENT` keyword appears before `AFTER` and `BEFORE`.
+* __Config__: When saving a config file, the configured permission mask is now applied.
+* __Arr__: When passing an object as key to `get()`, it is now cast to string.
+* __Inflector__: The separator of `friendly_title()` is now configurable.
+* __Pagination__: Logic has been completely rewritten to fix all bugs.
+* __Pagination__: You can now define an offset to shift the active page in the navigation block left or right.
+
 
 ### Packages
 
