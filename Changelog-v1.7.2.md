@@ -10,6 +10,8 @@ None.
 
 As a result of the security issue mentioned below, the auto-format of the response in the `Request_Curl` class is now disabled by default, as it is possible for a malicious site to construct a response of a specific reponse type that can lead to code execution. This means that if you use `Request_Curl`, you have to either enable this manually in your code (**ONLY** if you absolutely trust the site you connect to!), or add code to validate the response before you process it.
 
+The validation rule `required` rule no longer treats an input value `false` as a value, so passing this value will now trigger a validation error.
+
 ### Removed code (because it was deprecated in v1.7.1 or earlier)
 
 None.
@@ -35,39 +37,56 @@ There was one security advisory issued for 1.7.1, which also impact all previous
 * Unit tests have been adapted where needed to support PHPUnit 4.
 * The `html_tag` helper function now generates compliant HTML.
 * Several pieces of file handling code has been modified to handle Windows file paths better.
+* The Autoloader now thows an exception if the class file can be found, but it doesn't contain the class expected.
+* The Autoloader now supports loading Traits.
 
 ### Specific classes
 
+* __Agent__: Now correctly uses the defined browser agent instead of the system one.
+* __Arr__: New `keyval_to_assoc()` method converts key-value pairs into an associative array.
+* __Arr__: When passing an object as key to `get()`, it is now cast to string.
+* __Cache__: A check is added to avoid possible deadlocks with using files for caching.
+* __Cli__: Backtrace output has been rewritten to make it more readable on the commandline. 
+* __Config__: When saving a config file, the configured permission mask is now applied.
 * __Controller_Hybrid__: Now correctly handles returned array responses.
-* __Model_Crud__: Can now correctly handle properties with a `null` value.
-* __Session__: `set_flash()` now correctly resets the state when setting an existing expired flash value.
-* __Session__: Deleting a session cookie now takes the configured path and domain into account.
-* __Format__: CSV conversion methods now have separate config for import and export of CSV data.
-* __Format__: Improved CSV parsing, to support non-standards formats created by Microsoft applications.
 * __Controller_Rest__: When no data is returned, "204 NO CONTENT" status is set.
 * __Controller_Rest__: Better support for Digest authentication.
+* __Controller_Rest__: The option to specify the return format in the URL now actually works.
+* __Database__: The PDO driver will now add the `charset` to the DSN if not specified.
+* __Database__: The MySQL drivers no longer use the "AUTOCOMMIT" value, which interferes with table locking.
+* __Database__: `Insert` now has the options to define multiple value sets, to insert multiple rows at once.
 * __DBUtil__: Default values are now correctly quoted, instead of escaped.
 * __DBUtil__: Make sure the `COMMENT` keyword appears before `AFTER` and `BEFORE`.
 * __DBUtil__: Now allows you to set a specific DB connection to operate on.
-* __Config__: When saving a config file, the configured permission mask is now applied.
-* __Arr__: When passing an object as key to `get()`, it is now cast to string.
-* __Inflector__: The separator of `friendly_title()` is now configurable.
-* __Pagination__: Logic has been completely rewritten to fix all bugs.
-* __Pagination__: You can now define an offset to shift the active page in the navigation block left or right.
-* __Input__: Added better support for NGINX.
+* __Fieldset__: `field()` without parameter will now correctly return all defined fieldset fields.
 * __File__: `download()` now has the option to delete the file after download is completed.
 * __File__: New `file_exists()` method that will honour the defined Area.
-* __Arr__: New `keyval_to_assoc()` method converts key-value pairs into an associative array.
-* __Uri__: An empty URI string is valid input for `Uri::create()`.
-* __Fieldset__: `field()` without parameter will now correctly return all defined fieldset fields.
-* __Agent__: Now correctly uses the defined browser agent instead of the system one.
+* __File__: Fixed possible infinite recursion in `delete_dir()`.
 * __Form__: If no action is specified to `open()`, the current URI will be used.
+* __Format__: CSV conversion methods now have separate config for import and export of CSV data.
+* __Format__: Improved CSV parsing, to support non-standards formats created by Microsoft applications.
+* __Format__: CSV files without headers can now be imported.
+* __Format__: `to_csv()` now allows you to define custom headers.
+* __Format__: Incorrect handling of empty XML tags has been fixed.
+* __FTP__: Fixed directory recursion in `delete_dir()`.
+* __Inflector__: The separator of `friendly_title()` is now configurable.
+* __Input__: Added better support for NGINX.
 * __Lang__: If multiple languages are defined, the lang files are now loaded in the correct order.
 * __Log__: New `log_filename` config key allows you to override the generated log file name.
-* __Cache__: A check is added to avoid possible deadlocks with using files for caching.
-* __Cli__: Backtrace output has been rewritten to make it more readable on the commandline. 
+* __Model_Crud__: Can now correctly handle properties with a `null` value.
+* __Mongo_Db__: `like()` method now correctly uses it's wildcard parameters.
+* __Mongo_Db__: New method `list_collections()`.
+* __Pagination__: Logic has been completely rewritten to fix all bugs.
+* __Pagination__: You can now define an offset to shift the active page in the navigation block left or right.
+* __Session__: `set_flash()` now correctly resets the state when setting an existing expired flash value.
+* __Session__: Deleting a session cookie now takes the configured path and domain into account.
+* __Session__: Now has emulation of $_SESSION, to support external code using this to access session data.
 * __Str__: The `truncate` method now correctly handles multibyte strings.
-* __Database__: The PDO driver will now add the `charset` to the DSN if not specified.
+* __Uri__: An empty URI string is valid input for `Uri::create()`.
+* __Uri__: Uri suffixing has been rewritten to accept new long TLD names.
+* __Validation__: `valid_string` now allows you to test for "slash" and "backslash".
+* __Validation__: New `valid_collection` rule allows you to check against a predefined list of values.
+* __Validation__: The `required` rule no longer treats `false` as a value.
 * __Viewmodel__: Now has the option to unset a variable set on it.
 
 ### Packages
