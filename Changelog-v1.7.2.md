@@ -107,6 +107,7 @@ There was one security advisory issued for 1.7.1, which also impact all previous
 * __Oil__: Added the `--module` argument to add module support to the code generation commands.
 * __Oil__: Scaffolding templates are updated for Boostrap 3.
 * __Oil__: `oil test` now supports the PHPunit argument `--testsuite`.
+* __Oil__: `oil test` now supports the PHPunit argument `--debug`.
 * __Oil__: `oil generate model` now can generate ORM temporal or nestedset models.
 * __Orm__: `to_array` now also also exports EAV value pairs.
 * __Orm__: The `before_save` observer is now called before the object is checked for changes.
