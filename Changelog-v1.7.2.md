@@ -116,6 +116,7 @@ There was one security advisory issued for 1.7.1, which also impact all previous
 * __Oil__: `oil test` now supports the PHPunit argument `--testsuite`.
 * __Oil__: `oil test` now supports the PHPunit argument `--debug`.
 * __Oil__: `oil generate model` now can generate ORM temporal or nestedset models.
+* __Oil__: the `--with-viewmodel` switch has been renamed to `--with-presenter`.
 * __Orm__: `to_array` now also also exports EAV value pairs.
 * __Orm__: The `before_save` observer is now called before the object is checked for changes.
 * __Orm__: New `enable_event` and `disable_event` methods for enabling/disabling observer events.
