@@ -29,6 +29,7 @@ There was one security advisory issued for 1.7.1, which also impact all previous
 ### System changes
 
 * A possible XSS vulnerabity in the Profiler output has been fixed.
+* The `import()` function can now also import third-party classes in APPPATH/vendor.
 * When using multiple DB connections, the profiler now shows the connection used for the query.
 * The Profiler now html encodes the output to avoid incorrect handling of the ampersand.
 * The internal Markdown class has been removed, and replaced by the Composer library.
