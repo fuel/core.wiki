@@ -110,6 +110,7 @@ There was one security advisory issued for 1.7.1, which also impact all previous
 * __Email__: Added the option to strip or leave HTML comments in the HTML message body.
 * __Email__: New `Mandrill` driver to support sending email through Mandrill's email service.
 * __Email__: SMTP driver now supports STARTTLS for secure email. Used for example by Google mail.
+* __Email__: Now has a config option to automatically correct relative protocol URI's in HTML bodies.
 * __Oil__: `oil server` now has inline help.
 * __Oil__: Authentication in generated Admin controllers has been fixed.
 * __Oil__: Added the `--module` argument to add module support to the code generation commands.
