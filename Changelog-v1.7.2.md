@@ -52,6 +52,7 @@ There was one security advisory issued for 1.7.1, which also impact all previous
 * __Agent__: Now correctly uses the defined browser agent instead of the system one.
 * __Arr__: New `keyval_to_assoc()` method converts key-value pairs into an associative array.
 * __Arr__: When passing an object as key to `get()`, it is now cast to string.
+* __Asset__: Has a new config option "always_resolve", which will do local asset resolving even for absolute URL's.
 * __Cache__: A check is added to avoid possible deadlocks with using files for caching.
 * __Cli__: Backtrace output has been rewritten to make it more readable on the commandline. 
 * __Config__: When saving a config file, the configured permission mask is now applied.
