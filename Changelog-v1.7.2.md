@@ -55,6 +55,8 @@ There was one security advisory issued for 1.7.1, which also impact all previous
 * __Asset__: Has a new config option "always_resolve", which will do local asset resolving even for absolute URL's.
 * __Cache__: A check is added to avoid possible deadlocks with using files for caching.
 * __Cli__: Backtrace output has been rewritten to make it more readable on the commandline. 
+* __Cli__: Now has the option to disable output colouring.
+* __Cli__: New methods `stdout` and `stderr` allow you to redirect them to file.
 * __Config__: When saving a config file, the configured permission mask is now applied.
 * __Controller_Hybrid__: Now correctly handles returned array responses.
 * __Controller_Rest__: When no data is returned, "204 NO CONTENT" status is set.
