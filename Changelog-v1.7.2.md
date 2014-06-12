@@ -20,6 +20,17 @@ As a result of the security issue mentioned below, the auto-format of the respon
 
 The validation rule `required` rule no longer treats an input value `false` as a value, so passing this value will now trigger a validation error.
 
+##### Database
+
+A potentional vulnerability was discovered in the way column name quoting was done. This has been fixed. This means that coding SQL functions manually was something you could get away with earlier now require you to use DB::expr() to encapsulate the function.
+````php
+// old code, no longer works
+$result = DB::select("LOWER \"field\")")->from($table)->execute();
+
+// has to be replaced by
+$result = DB::select(DB::Expr("LOWER \"field\")"))->from($table)->execute();
+````
+
 ### Removed code (because it was deprecated in v1.7.1 or earlier)
 
 None.
