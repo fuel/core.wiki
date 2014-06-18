@@ -59,6 +59,7 @@ There was one security advisory issued for 1.7.1, which also impact all previous
 * Several pieces of file handling code has been modified to handle Windows file paths better.
 * The Autoloader now thows an exception if the class file can be found, but it doesn't contain the class expected.
 * The Autoloader now supports loading Traits.
+* Unit testing now has support for AspectMock.
 
 ### Specific classes
 
