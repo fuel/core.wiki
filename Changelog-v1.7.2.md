@@ -148,3 +148,4 @@ There was one security advisory issued for 1.7.1, which also impact all previous
 * __Orm__: You can now add custom sanitation code to a model (used when a model object is passed to a View).
 * __Parser__: Twig driver now support `Input::post`, `Session::get` and `Auth::check`.
 * __Parser__: Smarty driver how has the same Fuel interface plugins as Twig.
+* __Parser__: Now supports the "Lex" parser (http://github.com/pyrocms/lex).
