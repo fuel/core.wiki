@@ -86,6 +86,7 @@ There was one security advisory issued for 1.7.1, which also impact all previous
 * __File__: `download()` now has the option to delete the file after download is completed.
 * __File__: New `file_exists()` method that will honour the defined Area.
 * __File__: Fixed possible infinite recursion in `delete_dir()`.
+* __File__: `Download` now supports the option to select "inline" or "attachment" disposition.
 * __Form__: If no action is specified to `open()`, the current URI will be used.
 * __Format__: CSV conversion methods now have separate config for import and export of CSV data.
 * __Format__: Improved CSV parsing, to support non-standards formats created by Microsoft applications.
