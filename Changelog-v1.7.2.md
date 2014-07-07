@@ -144,6 +144,7 @@ $result = DB::select(DB::Expr("LOWER \"field\")"))->from($table)->execute();
 * __Oil__: `oil test` now supports the PHPunit argument `--debug`.
 * __Oil__: `oil generate model` now can generate ORM temporal or nestedset models.
 * __Oil__: the `--with-viewmodel` switch has been renamed to `--with-presenter`.
+* __Oil__: when `refine` calls an unknown command, it now lists the ones defined in the Task.
 * __Orm__: `to_array` now also also exports EAV value pairs.
 * __Orm__: The `before_save` observer is now called before the object is checked for changes.
 * __Orm__: New `enable_event` and `disable_event` methods for enabling/disabling observer events.
