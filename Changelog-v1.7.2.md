@@ -22,6 +22,22 @@ The validation rule `required` rule no longer treats an input value `false` as a
 
 ##### Database
 
+The PDO driver now returns the error code of the underlying database driver back as the error code in the `Database_Exception`, instead of the PDO error code. This allows you to act on specific platform errors.
+
+It also means you loose access to the original generic PDO error code, which you can work around by retrieving the current PDO database connection (through the `connection()` method on the database object) and call PDO's `errorCode()` method to retrieve the original generic PDO error code.
+
+### Removed code (because it was deprecated in v1.7.1 or earlier)
+
+None.
+
+### Security related
+
+##### Request_Curl
+
+There was one security advisory issued for 1.7.1, which also impact all previous versions from 1.1 onwards (see http://fuelphp.com/security-advisories). The issue is mitigated in 1.7.2, it is strongly advised that you upgrade as soon as possible, or alternatively follow the advice in the advisory.
+
+##### Database
+
 A potentional vulnerability was discovered in the way column name quoting was done. This has been fixed. This means that coding SQL functions manually was something you could get away with earlier now require you to use DB::expr() to encapsulate the function.
 ````php
 // old code, no longer works
@@ -30,14 +46,6 @@ $result = DB::select("LOWER \"field\")")->from($table)->execute();
 // has to be replaced by
 $result = DB::select(DB::Expr("LOWER \"field\")"))->from($table)->execute();
 ````
-
-### Removed code (because it was deprecated in v1.7.1 or earlier)
-
-None.
-
-### Security related
-
-There was one security advisory issued for 1.7.1, which also impact all previous versions from 1.1 onwards (see http://fuelphp.com/security-advisories). The issue is mitigated in 1.7.2, it is strongly advised that you upgrade as soon as possible, or alternatively follow the advice in the advisory.
 
 ### System changes
 
