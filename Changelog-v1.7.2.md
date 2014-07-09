@@ -68,6 +68,7 @@ $result = DB::select(DB::Expr("LOWER \"field\")"))->from($table)->execute();
 * The Autoloader now thows an exception if the class file can be found, but it doesn't contain the class expected.
 * The Autoloader now supports loading Traits.
 * Unit testing now has support for AspectMock.
+* The shutdown handler now logs any error if it fails to shutdown properly.
 
 ### Specific classes
 
@@ -87,6 +88,7 @@ $result = DB::select(DB::Expr("LOWER \"field\")"))->from($table)->execute();
 * __Database__: The PDO driver will now add the `charset` to the DSN if not specified.
 * __Database__: The MySQL drivers no longer use the "AUTOCOMMIT" value, which interferes with table locking.
 * __Database__: `Insert` now has the options to define multiple value sets, to insert multiple rows at once.
+* __Database__: Quoted strings can now passed to methods without requiring `DB::expr()`.
 * __DBUtil__: Default values are now correctly quoted, instead of escaped.
 * __DBUtil__: Make sure the `COMMENT` keyword appears before `AFTER` and `BEFORE`.
 * __DBUtil__: Now allows you to set a specific DB connection to operate on.
