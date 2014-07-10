@@ -69,6 +69,7 @@ $result = DB::select(DB::Expr("LOWER \"field\")"))->from($table)->execute();
 * The Autoloader now supports loading Traits.
 * Unit testing now has support for AspectMock.
 * The shutdown handler now logs any error if it fails to shutdown properly.
+* The included PHPSecLib version has been upgraded to the July 1st version of the php5 branch.
 
 ### Specific classes
 
