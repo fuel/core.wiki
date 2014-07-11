@@ -83,6 +83,7 @@ Error messages are now escaped, to prevent a possible XSS through the generated 
 * __Arr__: When passing an object as key to `get()`, it is now cast to string.
 * __Asset__: Has a new config option "always_resolve", which will do local asset resolving even for absolute URL's.
 * __Cache__: A check is added to avoid possible deadlocks with using files for caching.
+* __Cache__: Now has a driver for Xcache (http://xcache.lighttpd.net).
 * __Cli__: Backtrace output has been rewritten to make it more readable on the commandline. 
 * __Cli__: Now has the option to disable output colouring.
 * __Cli__: New methods `stdout` and `stderr` allow you to redirect them to file.
