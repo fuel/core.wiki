@@ -47,6 +47,10 @@ $result = DB::select("LOWER \"field\")")->from($table)->execute();
 $result = DB::select(DB::Expr("LOWER \"field\")"))->from($table)->execute();
 ````
 
+##### Errors
+
+Error messages are now escaped, to prevent a possible XSS through the generated error. Note that it is best practice not to display error messages in a production environment, so the possible risk for XSS is deemed to be very low.
+
 ### System changes
 
 * A possible XSS vulnerabity in the Profiler output has been fixed.
