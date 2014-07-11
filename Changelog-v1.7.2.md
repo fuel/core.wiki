@@ -99,6 +99,8 @@ Error messages are now escaped, to prevent a possible XSS through the generated 
 * __DBUtil__: Make sure the `COMMENT` keyword appears before `AFTER` and `BEFORE`.
 * __DBUtil__: Now allows you to set a specific DB connection to operate on.
 * __Fieldset__: `field()` without parameter will now correctly return all defined fieldset fields.
+* __Fieldset__: Now has a `delete()` method to remove an existing field from the fieldset.
+* __Fieldset_Field__: `set_fieldset()` now allows you to move a Field to a different fieldset.
 * __File__: `download()` now has the option to delete the file after download is completed.
 * __File__: New `file_exists()` method that will honour the defined Area.
 * __File__: Fixed possible infinite recursion in `delete_dir()`.
