@@ -71,9 +71,10 @@ Error messages are now escaped, to prevent a possible XSS through the generated 
 * Several pieces of file handling code has been modified to handle Windows file paths better.
 * The Autoloader now thows an exception if the class file can be found, but it doesn't contain the class expected.
 * The Autoloader now supports loading Traits.
-* Unit testing now has support for AspectMock.
 * The shutdown handler now logs any error if it fails to shutdown properly.
 * The included PHPSecLib version has been upgraded to the July 1st version of the php5 branch.
+* Unit testing now has support for AspectMock.
+* An entry to the phpunit xml to run tests in modules.
 
 ### Specific classes
 
