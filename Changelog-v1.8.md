@@ -28,4 +28,4 @@ t.b.d.
 
 ### Packages
 
-t.b.d.
+* __Parser__: In Twig templates you can now access the current Asset instance to load css, js or image files.
