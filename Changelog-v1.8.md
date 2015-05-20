@@ -24,8 +24,8 @@ t.b.d.
 
 ### Specific classes
 
-* __Controller_Hybrid__: calling a REST method from a browser now returns the correct result.
+t.b.d.
 
 ### Packages
 
-* __Parser__: In Twig templates you can now access the current Asset instance to load css, js or image files.
+t.b.d.
