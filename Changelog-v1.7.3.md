@@ -84,7 +84,6 @@ __Validation__: the `match_collection` rule can now be run in `strict` mode, whi
 * __Orm__: The slug observer now also works for Model_Soft models.
 * __Orm__: `to_array()` now handles multi-level relations of different type a lot better.
 * __Orm__: in a "many_many" relation, you can now define an ordering on a column in the "through" table.
-* __Orm__: some work-arounds have been added to the hydration process, to work around a PHP bug making is slower the more records you load.
 * __Orm__: models now allow you to define separate read- and write database connections.
 * __Orm__: better support for select(). Please not that is it still not advised to use this, and it is still required to have the PK as part of the result.
 * __Orm__: the behaviours `filter_properties` and `array_excludes` for `to-array()` now have getters.
