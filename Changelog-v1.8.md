@@ -4,7 +4,7 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 ### Important fixes, changes, notes. Read them carefully.
 
-t.b.d.
+This version provides full compatibility with PHP 7. To achieve this, the \Fuel\Error class had to be renamed to \Fuel\Errorhandler. If your application calls the Error class directly, or has extended the Error class, make sure you make the appropriate changes after you have upgraded!
 
 ### Backward compatibility notes
 
