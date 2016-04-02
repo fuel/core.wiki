@@ -6,6 +6,8 @@ When you decide to upgrade to a new version, pay attention to the changes docume
 
 This version provides full compatibility with PHP 7. To achieve this, the \Fuel\Error class had to be renamed to \Fuel\Errorhandler. The new error handler has full support for PHP 7's new Error exceptions. If your application calls the Error class directly, or has extended the Error class, make sure you make the appropriate changes after you have upgraded!
 
+The oil installer has been updated to use composer to install Fuel, and to provide better support for MacOS.
+
 ### Backward compatibility notes
 
 * The included PHPSecLib version has been swapped by the composer package. If your application creates instances of PHPSecLib classes, check your code for compatibility issues, for example with the use of namespaces.
