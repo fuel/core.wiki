@@ -71,4 +71,25 @@ The oil installer has been updated to use composer to install Fuel, and to provi
 ### Packages
 
 * Auth: login drivers now uses the internal PHP function `hash_pbkdf2()` function to hash passwords.
+* Auth: the Opauth driver will now pass a "group_id" back in the result if the login provider supplies this value in its response.
+* Auth: the Opauth driver now has a `get_instance()` method to return the current Opauth instance.
+* Auth: migrations now use the configured "db_connection" from the simpleauth/ormauth config, if defined.
+* Auth: `auth_check()` now also accepts the name of the login driver (as a string), besides the login driver instance.
+* Auth: updated the Auth classes to support the PHPSecLib composer package.
+* Email: Fixed bug in text wrapping where spaces could be stripped from HTML tags.
+* Email: Added a check on the availability of mbstring extensions before its functions are used.
 * Oil: migrate now has a new "--installed" option, which only runs migrations for packages and modules defined in the "always_load" section of the config. You can use it in conjunction with "--modules" and "--packages" to include some manually loaded modules or packages.
+* Oil: new "--with-test" option to scaffolding will generate corresponding test classes for each class generated.
+* Oil: "fromdb" task has a new "migration" command that allows you to generate migrations from an existing database. NOTE: these need to be checked as not all details can be retrieved from an existing table!
+* Orm: Fixed SQL generation error when `DB::expression()` was used at the left-hand side of a query statement.
+* Orm: Fixed a decimal point positioning issue in the Typing observer.
+* Orm: Fixed a problem in the Temporal model where the incorrect primary key values where used when generating a WHERE clause.
+* Orm: Added the option to `dump_tree()` to include a path URI, mainly useful when working with nested sets.
+* Orm: The typing observer can now handle floats in all locales (the decimal point is comma problem).
+* Orm: Implemented a workaround for slow access of large array entries by reference (see https://bugs.php.net/bug.php?id=68624)
+* Orm: A bug that caused related data in a many-many relation to be incorrectly hydrated has been fixed.
+* Parser: It is now possible to load Mustache partials. If none are defined, the UTF-8 partial is loaded by default.
+* Parser: for View variables supporting the `Sanitation` interface, sanitation is disabled after rendering the view to return the object in its original state.
+* Parser: for jade templates, now the Talesoft Jade renderer is supported too, besides the already supported Everzet renderer. 
+* Parser: fixed a bug that caused loading template files with multiple dots to fail.
+* Parser: Twig templates now have access to the `Auth::get()` method through "auth_get".
