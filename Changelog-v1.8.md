@@ -26,7 +26,6 @@ The oil installer has been updated to use composer to install Fuel, and to provi
 ### System changes
 
 * The database classes have been refactored. `Database_Query` is now properly extendable, and `DBUtil` schema manipulations have been abstracted in order to support multiple DB platforms.
-* New drivers have been added for "dblib" (MS-SQL/Sybase), "sqlsrv" (MS-SQL on Windows) and "SQLite". 
 * The framework now supports generic HTTP status 400 messages through the new `HttpBadRequestException` exception. 
 * When a database migration is run, and the database schema is ahead of the migration configuration file, the status is synced before any migrations are run. This makes sure migrations don't run twice, which may happen when you update multiple application instances using a shared clustered database.
 * You can now correctly use "hybrid" controller (like "\Controller\Something_Class") names as documented.
