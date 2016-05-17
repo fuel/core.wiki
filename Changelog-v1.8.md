@@ -11,6 +11,7 @@ The oil installer has been updated to use composer to install Fuel, and to provi
 ### Backward compatibility notes
 
 * The included PHPSecLib version has been swapped by the composer package. If your application creates instances of PHPSecLib classes, check your code for compatibility issues, for example with the use of namespaces.
+* Database hacks in the generic PDO code have been removed, and replaced by platform drivers containing the replacement for this hacks. At this moment, platform drivers for "SQLite" and "SQLSrv" exist.
 
 ### Removed code (because it was deprecated in v1.7.3 or earlier)
 
