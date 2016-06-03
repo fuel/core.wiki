@@ -1,13 +1,4 @@
-### Important fixes, changes, notes. Read them carefully.
-
-
-### Backward compatibility notes
-
-
-### Removed code (because it was deprecated in v1.7.3 or earlier)
-
-
-### Security related
+#### Security related
 
 * composer.json now installs (or upgrades to) Monolog version 1.18, due to security reports about the previously recommended version (1.5.x).
 
