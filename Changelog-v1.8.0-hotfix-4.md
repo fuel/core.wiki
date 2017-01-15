@@ -1,8 +1,39 @@
-#### Security related
+### Security related
+
+* [SEC-CORE-007]:  Filenames in `ImageMagick` were passed to `exec()` without proper escaping.
+* VENDORPATH is now also stripped from generated profiler and error output, to prevent path exposure.
+
+The the website for more information about reported security issues and their status.
 
 ### System changes
 
+* Fuel now uses version 1.4.0 of the PHP-Markdown composer package.
+
 ### Specific classes
+
+* `Asset`: [BUG-FIX]: The "always_resolve" config should only apply to local assets. 
+* `Asset`: [BUG-FIX]: Make sure a passed data type is not overwritten. 
+* `DB`: [BUG-FIX]: PDO attributes passed on in the "attrs" config key are no longer ignored.
+* `DB`: [FEATURE]: You can now use `DB::expr()` and sub-queries as argument for a `join()`.
+* `DB`: [FEATURE]: `DB::expr()` and sub-queries now properly support defined table aliases.
+* `Cli`: [FEATURE]: CLI scripts now exit with exit code 1 on fatal errors.
+* `File`: [BUG-FIX]: Additional checks have been added to prevent possible errors when creating new directories concurrently.
+* `File`: [BUG-FIX]: Fixed issues with creating new directories on Windows.
+* `File`: [FEATURE]: When copying a file, its permissions are now copied as well.
+* `Input`: [FEATURE]: Input now supports variables posted as "multipart/form-data".
+* `Input`: [FEATURE]: Input is no longer defined globally, but per request. This allows you to set input variables on HMVC requests.
+* `Input`: [FEATURE]: Optional values are now stripped from the "Content-Type".
+* `Migrate`: [FEATURE]: A new configuration key "flush_cache" allows you to flush all cache after a migration has run.
+* `Pagination`: [BUG-FIX]: Specifying a non-existent uri-segment no longer throws an error.
+* `Presenter`: [FEATURE]: You can now use the `set_view()` method to change views on an already instantiated Presenter.
+* `Profiler`: [FEATURE]: You can now overload the HEIGHT, DETAILS, BOTTOM and SHOWONLOAD javascript variables in your application to control initial behaviour of the profiler.
+* `Profiler`: [FEATURE]: A new "log_profile_data" configuration key allows profile data to be written to a file.
+* `Profiler`: [BUG-FIX]: Database profile data is no longer generated when profiling is disabled in the config.
+* `Redis_Db`: [BUG-FIX]: Fixed infinite loop when the connection got lost while writing to the database.
+* `Request`: [BUG-FIX]: Strip attributes from content-type response header, to make sure the mime-type matches correctly when setting a response.
+* `Session`: [BUG-FIX]: The session handler code has been updated to support PHP7.x.
+* `Str`: [BUG-FIX]: `truncate()` now handles self-closing HTML tags properly. 
+* `Validation`: [BUG-FIX]: The `validate()` method now supports array dot-notation to directly access posted array data. 
 
 ### Packages
 
