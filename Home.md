@@ -1,6 +1,10 @@
 ## Changelog
 
 Pages to keep track of big changes for next release that need extra attention in release blog.
+* [[Changelog v1.8.1]]
+* [[Changelog v1.8.0 hotfix 4]]
+* [[Changelog v1.8.0 hotfix 3]]
+* [[Changelog v1.8.0 hotfix 2]]
 * [[Changelog v1.8.0 hotfix 1]]
 * [[Changelog v1.8]]
 * [[Changelog v1.7.3]]
