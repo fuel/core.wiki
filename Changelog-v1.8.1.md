@@ -80,3 +80,21 @@ It will detect if the string is using the old encryption or the new encryption. 
 
 ### Packages
 
+* `Auth`: Fixed a bug in the validation rules of the User model.
+* `Auth`: When checking for access, you can now also pass the area name only (matches any right assigned in that area).
+* `Auth`: For security reasons, OpAuths response has been changed from serialized to jsob. This response is now supported.
+* `Oil`: Improved Model and Migration generation.
+* `Oil`: Improved index support when generating migrations from an existing database table.
+* `Oil`: Generated controllers now support pagination on their index page.
+* `Oil`: Generating from existing tables now yield more details about the column.
+* `Parser`: Markdown views no longer uses a dedicated version of Markdown, but the version installed via Composer.
+* `Parser`: Creating a parser view object without a view name passed no longer triggers an exception.
+* `Parser`: Support added for Handlebars templates though the LightnCandy composerpackage.
+* `Orm`: `forge()` now accepts an object implementing ArrayAccess to add data to the ORM object.
+* `Orm`: `Observer_Typing` now supports the fieldtype `encrypt` to transparently encrypt/decrypt data going into the database.
+* `Orm`: `Observer_Typing` now support a field definition 'db_decimals', which you can use if your internal representation is different from the column definition (so objects aren't marked as changed incorrectly).
+* `Orm`: Added a 'caching' config key to the ORM config, to configure default object caching behaviour.
+* `Orm`: Now has a `caching()` method to enable or disable ORM object caching.
+* `Orm`: Now has a `flush_cache()` method to flush the loaded ORM object cache.
+* `Orm`: You can now disconnect related objects by assigning `null` or `array()` to the relation, which behaves identical to using `unset()`.
+* `Email`: Mailgun email header generation has been improved.
